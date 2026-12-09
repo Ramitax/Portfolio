@@ -8,10 +8,12 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "content": "node scripts/build-content.mjs && node scripts/generate-routes.mjs && node scripts/optimize-images.mjs",
+    "licenses": "license-checker --production --summary",
     "serve:ssr:portfolio": "node dist/portfolio/server/server.mjs",
     "lint": "ng lint"
   },
   "private": true,
+  "license": "MIT",
   "packageManager": "npm@12.2.2",
   "dependencies": {
     "@angular/common": "^22.3.0",
@@ -42,6 +44,7 @@
     "eslint": "^10.14.0",
     "gray-matter": "^4.0.3",
     "jsdom": "^31.0.1",
+    "license-checker": "^25.0.1",
     "marked": "^18.4.1",
     "marked-gfm-heading-id": "^4.1.5",
     "prettier": "^3.8.1",

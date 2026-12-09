@@ -1,0 +1,17 @@
+# NOTICE
+
+This project is a migration of bchiang7/v4 (https://github.com/bchiang7/v4),
+the personal website of Brittany Chiang (https://brittanychiang.com), originally
+released under the MIT License.
+
+- Original design, content and code by Brittany Chiang — MIT License
+  (see LICENSE).
+- Original font binaries (Calibre by Klim Type Foundry, SF Mono by Apple) are
+  NOT included; they were replaced by OFL-licensed fonts (Inter, JetBrains Mono
+  via @fontsource).
+- Icon SVG geometry is reproduced from the original repository (MIT).
+- Placeholder personal content (name, email, socials, resume, photos) belongs
+  to Brittany Chiang; replace it with your own via src/app/config.ts and
+  content/ before deploying.
+- Dependencies and their licenses: run `npx license-checker --summary` (all
+  permissive: MIT, Apache-2.0, ISC, OFL-1.1, BSD).
