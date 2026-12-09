@@ -1,0 +1,108 @@
+// SCSS mixins ported from the original mixins.js.
+
+@use 'tokens' as *;
+
+// Breakpoints (max-width, as in the original theme.js)
+@mixin bp($bp) {
+  @media (max-width: $bp) {
+    @content;
+  }
+}
+
+@mixin green-link {
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  position: relative;
+  color: var(--green);
+  transition: var(--transition);
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    color: var(--green);
+    background-color: var(--green-tint);
+  }
+}
+
+@mixin inline-link {
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  position: relative;
+  color: inherit;
+  transition: var(--transition);
+  cursor: pointer;
+
+  &:focus {
+    outline: none;
+  }
+
+  &::after {
+    content: '';
+    display: block;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background: var(--light-slate);
+    transition: var(--transition);
+  }
+
+  &:hover::after,
+  &:focus::after {
+    width: 100%;
+  }
+}
+
+@mixin small-button {
+  color: var(--green);
+  background-color: transparent;
+  border: 1px solid var(--green);
+  border-radius: var(--border-radius);
+  padding: 0.75rem 1rem;
+  font-size: var(--fz-sm);
+  font-family: var(--font-mono);
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--transition);
+
+  &:hover,
+  &:focus {
+    outline: none;
+    box-shadow: 3px 3px 0 0 var(--green);
+    transform: translate(-4px, -4px);
+
+    // preserve the outline for keyboard focus
+    &:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
+  }
+}
+
+@mixin big-button {
+  @include small-button;
+
+  width: max-content;
+  font-size: var(--fz-md);
+  padding: 1.25rem 1.75rem;
+}
+
+@mixin box-shadow {
+  box-shadow: 0 10px 30px -15px var(--navy-shadow);
+
+  &:hover,
+  &:focus {
+    box-shadow: 0 20px 30px -15px var(--navy-shadow);
+  }
+}
+
+@mixin fancy-underline {
+  background-image: linear-gradient(to right, var(--green), var(--green));
+  background-size: 100% 2px;
+  background-repeat: no-repeat;
+  background-position: 0 calc(100% - 2px);
+}

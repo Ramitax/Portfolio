@@ -1,0 +1,282 @@
+// Global styles: reset, fonts, base structure, a11y, selection, scrollbar, print.
+// Ported from the original GlobalStyle.js / Print.js (see MIGRATION.md).
+
+@use 'styles/tokens';
+@use 'styles/mixins' as *;
+
+// ---------- Fonts (self-hosted OFL, via @fontsource) ----------
+@use '@fontsource/inter/400.css' as *;
+@use '@fontsource/inter/500.css' as *;
+@use '@fontsource/inter/600.css' as *;
+@use '@fontsource/jetbrains-mono/400.css' as *;
+@use '@fontsource/jetbrains-mono/600.css' as *;
+
+// ---------- Reset ----------
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+// ---------- Base ----------
+html {
+  box-sizing: border-box;
+  width: 100%;
+  scroll-padding-top: 100px; // fixed navbar offset for anchor jumps
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 480px) {
+    scroll-padding-top: 70px;
+  }
+}
+
+body {
+  color: var(--slate);
+  background-color: var(--navy);
+  font-family: var(--font-sans);
+  font-size: var(--fz-xl);
+  line-height: 1.3;
+
+  @media (max-width: 480px) {
+    font-size: var(--fz-lg);
+  }
+
+  &.hidden {
+    overflow: hidden; // loader gate
+  }
+
+  &.blur {
+    overflow: hidden;
+
+    #content > * {
+      filter: blur(5px) brightness(0.7);
+      transition: var(--transition);
+      pointer-events: none;
+      user-select: none;
+    }
+  }
+}
+
+// Remove hover/focus blur when reduced motion is requested
+@media (prefers-reduced-motion: reduce) {
+  body.blur #content > * {
+    filter: none;
+    transition: none;
+  }
+}
+
+#root,
+main {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 200px 150px;
+
+  &.fill-height {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  @media (max-width: 1080px) {
+    padding: 200px 100px;
+  }
+
+  @media (max-width: 768px) {
+    padding: 150px 50px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 125px 25px;
+  }
+}
+
+section {
+  margin: 0 auto;
+  padding: 100px 0;
+  max-width: 1000px;
+
+  @media (max-width: 768px) {
+    padding: 80px 0;
+  }
+
+  @media (max-width: 480px) {
+    padding: 60px 0;
+  }
+}
+
+// ---------- Typography ----------
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: var(--lightest-slate);
+  line-height: 1.1;
+}
+
+h1 {
+  @media (max-width: 480px) {
+    font-size: 28px;
+  }
+}
+
+p {
+  color: var(--slate);
+}
+
+// Numbered section headings (CSS counters, as in the original)
+main {
+  counter-reset: section;
+}
+
+.numbered-heading {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 10px 0 40px;
+  width: 100%;
+  font-size: clamp(26px, 3vw, var(--fz-heading));
+  white-space: nowrap;
+
+  &::before {
+    content: '0' counter(section) '.';
+    counter-increment: section;
+    margin-right: 10px;
+    font-family: var(--font-mono);
+    font-weight: 400;
+    color: var(--green);
+    font-size: clamp(16px, 3vw, 20px);
+  }
+
+  &::after {
+    content: '';
+    display: block;
+    position: relative;
+    top: 2px;
+    width: 300px;
+    height: 1px;
+    margin-left: 20px;
+    background-color: var(--dark-slate);
+
+    @media (max-width: 1080px) {
+      width: 100px;
+    }
+
+    @media (max-width: 480px) {
+      width: 0;
+      margin: 0;
+    }
+  }
+}
+
+// ---------- Links ----------
+a {
+  color: var(--green);
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+}
+
+// ---------- A11y ----------
+:focus-visible {
+  outline: 2px dashed var(--dark-slate);
+  outline-offset: 3px;
+}
+
+.skip-to-content {
+  position: absolute;
+  z-index: 101;
+  top: -100px;
+  left: 0;
+  background: var(--light-navy);
+  color: var(--white);
+  padding: 12px 16px;
+  font-family: var(--font-mono);
+  font-size: var(--fz-sm);
+
+  &:focus {
+    top: 0;
+    transition: none;
+  }
+}
+
+// ---------- Selection & scrollbar ----------
+::selection {
+  background: var(--lightest-navy);
+  color: var(--lightest-slate);
+  -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--dark-navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--lightest-navy);
+  border-radius: 10px;
+  border: 3px solid var(--dark-navy);
+  -webkit-transition: var(--transition);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--slate);
+}
+
+// ---------- Reduced motion ----------
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// ---------- Print (ported from Print.js) ----------
+@media print {
+  body {
+    background: transparent;
+    color: #000;
+    font-size: 12pt;
+  }
+
+  nav,
+  footer,
+  .side-elements,
+  #loader,
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 10pt;
+  }
+}
