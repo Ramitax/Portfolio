@@ -3,13 +3,58 @@
 
 @use 'styles/tokens';
 @use 'styles/mixins' as *;
-
-// ---------- Fonts (self-hosted OFL, via @fontsource) ----------
 @use '@fontsource/inter/400.css' as *;
 @use '@fontsource/inter/500.css' as *;
 @use '@fontsource/inter/600.css' as *;
 @use '@fontsource/jetbrains-mono/400.css' as *;
 @use '@fontsource/jetbrains-mono/600.css' as *;
+
+// Entry transitions (port of TransitionStyles.js, driven by .mounted + --delay)
+.fade {
+  opacity: 0;
+
+  &.mounted,
+  .mounted & {
+    opacity: 1;
+    transition: opacity 300ms var(--easing);
+  }
+}
+
+.fadeup {
+  opacity: 0.01;
+  transform: translateY(20px);
+
+  &.mounted,
+  .mounted & {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms var(--easing) var(--delay, 0ms), transform 300ms var(--easing) var(--delay, 0ms);
+  }
+}
+
+.fadedown {
+  opacity: 0.01;
+  transform: translateY(-20px);
+
+  &.mounted,
+  .mounted & {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 300ms var(--easing) var(--delay, 0ms), transform 300ms var(--easing) var(--delay, 0ms);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade,
+  .fadeup,
+  .fadedown {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+// ---------- Fonts (self-hosted OFL, via @fontsource) ----------
 
 // ---------- Reset ----------
 *,

@@ -100,6 +100,18 @@
   }
 }
 
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 @mixin fancy-underline {
   background-image: linear-gradient(to right, var(--green), var(--green));
   background-size: 100% 2px;
