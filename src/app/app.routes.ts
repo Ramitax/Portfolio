@@ -1,16 +1,8 @@
 import { Routes } from '@angular/router';
-import { contentServerRoutes } from './data/routes.server.generated';
 
-// Content-derived client routes: post detail pages and tag pages. The route
-// list is generated from content.json by scripts/generate-routes.mjs, mirroring
-// the original URL scheme (frontmatter slugs and kebab-cased tags).
-// Post and tag pages are wired in Phase 5; until then they load a placeholder.
-const postTagRoutes: Routes = contentServerRoutes.map((r) => ({
-  path: r.path,
-  loadComponent: () =>
-    import('./features/pensieve/post-tag-placeholder').then((m) => m.PostTagPlaceholder),
-}));
-
+// Content routes use parameters bound to the PostTag component inputs via
+// withComponentInputBinding. The prerender route list (data/routes.server.generated.ts)
+// enumerates every post and tag URL, mirroring the original URL scheme.
 export const routes: Routes = [
   {
     path: '',
@@ -32,7 +24,14 @@ export const routes: Routes = [
     title: 'Tags | Pensieve | Brittany Chiang',
     loadComponent: () => import('./features/pensieve/tags/tags').then((m) => m.Tags),
   },
-  ...postTagRoutes,
+  {
+    path: 'pensieve/tags/:tagSlug',
+    loadComponent: () => import('./features/pensieve/post-tag').then((m) => m.PostTag),
+  },
+  {
+    path: 'pensieve/:slug',
+    loadComponent: () => import('./features/pensieve/post-tag').then((m) => m.PostTag),
+  },
   {
     path: '**',
     title: '404 Page Not Found | Brittany Chiang',

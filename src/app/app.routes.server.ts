@@ -1,10 +1,10 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
-import { contentServerRoutes } from './data/routes.server.generated';
 
-// Static shell routes; content routes (posts/tags) are generated from content.json
-// by scripts/generate-routes.mjs into data/routes.server.generated.ts.
+/**
+ * All routes prerendered. Parameterized post/tag routes enumerate their
+ * values via getPrerenderParams (read from generated content.json).
+ */
 export const serverRoutes: ServerRoute[] = [
-  ...contentServerRoutes,
   {
     path: '',
     renderMode: RenderMode.Prerender,
@@ -20,6 +20,24 @@ export const serverRoutes: ServerRoute[] = [
   {
     path: 'pensieve/tags',
     renderMode: RenderMode.Prerender,
+  },
+  {
+    path: 'pensieve/tags/:tagSlug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => {
+      const { tags } = await import('./data/content.json');
+      return tags.map((t) => ({ tagSlug: t.slug }));
+    },
+  },
+  {
+    path: 'pensieve/:slug',
+    renderMode: RenderMode.Prerender,
+    getPrerenderParams: async () => {
+      const { posts } = await import('./data/content.json');
+      return posts.map((p) => ({
+        slug: p.slug.replace(/^\/pensieve\//, ''),
+      }));
+    },
   },
   {
     path: '**',
