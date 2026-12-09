@@ -1,0 +1,818 @@
+{
+  "jobs": [
+    {
+      "title": "Lead Engineer",
+      "company": "Upstatement",
+      "range": "May 2018 - Present",
+      "url": "https://www.upstatement.com/",
+      "date": "2018-05-14",
+      "html": "<ul>\n<li>Deliver high-quality, robust production code for a diverse array of projects for clients including Harvard Business School, Everytown for Gun Safety, Pratt Institute, Koala Health, Vanderbilt University, The 19th News, and more</li>\n<li>Work alongside creative directors to lead the research, development, and architecture of technical solutions to fulfill business requirements</li>\n<li>Collaborate with designers, project managers, and other engineers to transform creative concepts into production realities for clients and stakeholders</li>\n<li>Provide leadership within engineering department through close collaboration, knowledge shares, and mentorship</li>\n</ul>\n"
+    },
+    {
+      "title": "UI Engineer Co-op",
+      "company": "Apple",
+      "range": "July - December 2017",
+      "url": "https://www.apple.com/music/",
+      "date": "2017-12-21",
+      "html": "<ul>\n<li>Developed and styled interactive web applications for Apple Music using Ember and SCSS</li>\n<li>Built and shipped the Apple Music Extension for Facebook Messenger leveraging third-party and internal API integrations</li>\n<li>Architected and implemented the user interface of Apple Music&#39;s embeddable web player widget for in-browser user authorization and full song playback</li>\n<li>Contributed extensively to the creation of MusicKit JS, a public-facing JavaScript SDK for embedding Apple Music players into web applications</li>\n</ul>\n"
+    },
+    {
+      "title": "Developer",
+      "company": "Scout Studio",
+      "range": "Spring 2016 & 2017",
+      "url": "https://web.northeastern.edu/scout/",
+      "date": "2017-04-01",
+      "html": "<ul>\n<li>Collaborated with other student designers and engineers on pro-bono projects to create new brands, design systems, and websites for organizations in the community</li>\n<li>Built and delivered technical solutions according to stakeholder business requirements</li>\n</ul>\n"
+    },
+    {
+      "title": "Software Engineer Co-op",
+      "company": "Starry",
+      "range": "July - December 2016",
+      "url": "https://starry.com/",
+      "date": "2016-12-21",
+      "html": "<ul>\n<li>Engineered and improved major features of Starry&#39;s customer-facing Android web app using ES6, Handlebars, Backbone, Marionette, and CSS</li>\n<li>Proposed and implemented scalable solutions to issues identified with cloud services and applications responsible for communicating with the Starry Station internet router</li>\n<li>Collaborated with designers and other developers to ensure thoughtful and consistent user experiences across Starry’s iOS and Android mobile apps</li>\n</ul>\n"
+    },
+    {
+      "title": "Creative Technologist Co-op",
+      "company": "MullenLowe",
+      "range": "July - December 2015",
+      "url": "https://us.mullenlowe.com/",
+      "date": "2015-12-21",
+      "html": "<ul>\n<li>Developed, maintained, and shipped production code for client websites primarily using HTML, CSS, Sass, JavaScript, and jQuery</li>\n<li>Performed quality assurance tests on various sites to ensure cross-browser compatibility and mobile responsiveness</li>\n<li>Clients included JetBlue, Lovesac, U.S. Cellular, U.S. Department of Defense, and more</li>\n</ul>\n"
+    }
+  ],
+  "featured": [
+    {
+      "order": 1,
+      "title": "Halcyon Theme",
+      "cover": "/images/featured/HalcyonTheme/halcyon.png",
+      "tech": [
+        "VS Code",
+        "Sublime Text",
+        "Atom",
+        "iTerm2",
+        "Hyper"
+      ],
+      "github": "https://github.com/bchiang7/halcyon-site",
+      "external": "https://halcyon-theme.netlify.com/",
+      "cta": "",
+      "html": "<p>A minimal, dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more. Available on <a href=\"https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Visual Studio Marketplace</a>, <a href=\"https://packagecontrol.io/packages/Halcyon%20Theme\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Package Control</a>, <a href=\"https://atom.io/themes/halcyon-syntax\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Atom Package Manager</a>, and <a href=\"https://www.npmjs.com/package/hyper-halcyon-theme\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">npm</a>.</p>\n"
+    },
+    {
+      "order": 2,
+      "title": "Spotify Profile",
+      "cover": "/images/featured/SpotifyProfile/demo.png",
+      "tech": [
+        "React",
+        "Styled Components",
+        "Express",
+        "Spotify API",
+        "Heroku"
+      ],
+      "github": "https://github.com/bchiang7/spotify-profile",
+      "external": "https://spotify-profile.herokuapp.com/",
+      "cta": "",
+      "html": "<p>A web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more.</p>\n"
+    }
+  ],
+  "projects": [
+    {
+      "date": "2022-10-08",
+      "title": "Harvard Business School Design System",
+      "tech": [
+        "Storybook",
+        "React",
+        "TypeScript"
+      ],
+      "github": "",
+      "external": "",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2022-09-08",
+      "title": "Threadable",
+      "tech": [
+        "React Native",
+        "Ruby on Rails",
+        "Firebase"
+      ],
+      "github": "",
+      "external": "https://www.threadablebooks.com/",
+      "company": "Upstatement",
+      "ios": "https://apps.apple.com/us/app/threadable/id1550995547",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2022-08-08",
+      "title": "Pratt",
+      "tech": [
+        "WordPress",
+        "Timber",
+        "WordPress Multisite",
+        "Gutenberg",
+        "JS"
+      ],
+      "github": "",
+      "external": "https://www.pratt.edu/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2022-01-20",
+      "title": "Everytown Gun Law Rankings",
+      "tech": [
+        "WordPress",
+        "Timber",
+        "PHP",
+        "Airtable API"
+      ],
+      "github": "",
+      "external": "https://everytownresearch.org/rankings/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2021-09-01",
+      "title": "Koala Health",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Redux Toolkit",
+        "Stripe",
+        "Algolia",
+        "Firebase Auth",
+        "Formik",
+        "Yup",
+        "Vercel"
+      ],
+      "github": "",
+      "external": "https://www.koala.health/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2021-07-01",
+      "title": "Philadelphia Inquirer Sports Scoreboards",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Stats Perform API"
+      ],
+      "github": "",
+      "external": "https://www.inquirer.com/sports/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2021-06-01",
+      "title": "Vanderbilt Design System",
+      "tech": [
+        "Twig",
+        "Puppy",
+        "JS"
+      ],
+      "github": "",
+      "external": "https://www.vanderbilt.edu/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2020-09-15",
+      "title": "Michelle Wu for Boston Grassroots Toolkit",
+      "tech": [
+        "Gatsby",
+        "Styled Components"
+      ],
+      "github": "",
+      "external": "https://toolkit.michelleforboston.com/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2020-08-02",
+      "title": "The 19th News",
+      "tech": [
+        "WordPress",
+        "Timber",
+        "Gutenberg",
+        "PHP",
+        "JS",
+        "Mailchimp",
+        "AMP"
+      ],
+      "github": "",
+      "external": "https://19thnews.org/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2020-07-16",
+      "title": "Northeastern CSSH",
+      "tech": [
+        "WordPress",
+        "Timber",
+        "WordPress Multisite",
+        "PHP",
+        "Algolia",
+        "JS"
+      ],
+      "github": "",
+      "external": "https://cssh.northeastern.edu/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2020-03-27",
+      "title": "Integrating Algolia Search with WordPress Multisite",
+      "tech": [
+        "Algolia",
+        "WordPress",
+        "PHP"
+      ],
+      "github": "",
+      "external": "https://medium.com/stories-from-upstatement/integrating-algolia-search-with-wordpress-multisite-e2dea3ed449c",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Building a custom multisite compatible WordPress plugin to build global search with Algolia</p>\n"
+    },
+    {
+      "date": "2020-01-10",
+      "title": "Time to Have More Fun",
+      "tech": [
+        "Next.js",
+        "Tailwind CSS",
+        "Firebase"
+      ],
+      "github": "https://github.com/bchiang7/time-to-have-more-fun",
+      "external": "https://time-to-have-more-fun.now.sh/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>A single page web app for helping me choose where to travel, built with Next.js, Firebase, and Tailwind CSS</p>\n"
+    },
+    {
+      "date": "2019-11-25",
+      "title": "Upstatement.com",
+      "tech": [
+        "Nuxt",
+        "Vue",
+        "Prismic"
+      ],
+      "github": "",
+      "external": "https://www.upstatement.com/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2019-11-12",
+      "title": "Building a Headless Mobile App CMS From Scratch",
+      "tech": [
+        "Node",
+        "Express",
+        "Firebase",
+        "Vue"
+      ],
+      "github": "",
+      "external": "https://medium.com/stories-from-upstatement/building-a-headless-mobile-app-cms-from-scratch-bab2d17744d9",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Find out how we built a custom headless CMS with Node, Express, and Firebase for a project at Upstatement</p>\n"
+    },
+    {
+      "date": "2019-11-12",
+      "title": "Moms Demand Action Mobile App",
+      "tech": [
+        "NativeScript Vue",
+        "iOS",
+        "Android"
+      ],
+      "github": "",
+      "external": "https://www.upstatement.com/work/moms-demand-action/",
+      "company": "Upstatement",
+      "ios": "https://apps.apple.com/us/app/demand-action/id1475502876",
+      "android": "https://play.google.com/store/apps/details?id=com.momsdemandaction.app",
+      "showInProjects": false,
+      "html": ""
+    },
+    {
+      "date": "2019-07-15",
+      "title": "OctoProfile",
+      "tech": [
+        "Next.js",
+        "Chart.js",
+        "GitHub API"
+      ],
+      "github": "https://github.com/bchiang7/octoprofile",
+      "external": "https://octoprofile.now.sh",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>A nicer look at your GitHub profile and repo stats. Includes data visualizations of your top languages, starred repositories, and sort through your top repos by number of stars, forks, and size.</p>\n"
+    },
+    {
+      "date": "2018-12-29",
+      "title": "Google Keep Clone",
+      "tech": [
+        "Vue",
+        "Firebase"
+      ],
+      "github": "https://github.com/bchiang7/google-keep-vue-firebase",
+      "external": "https://keep-vue.netlify.com/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>A simple Google Keep clone built with Vue and Firebase.</p>\n"
+    },
+    {
+      "date": "2018-12-18",
+      "title": "Spotify Profile",
+      "tech": [
+        "React",
+        "Express",
+        "Styled Components"
+      ],
+      "github": "https://github.com/bchiang7/spotify-profile",
+      "external": "https://spotify-profile.herokuapp.com/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>A web app for visualizing personalized Spotify data. View your top artists, top tracks, recently played tracks, and detailed audio information about each track. Create and save new playlists of recommended tracks based on your existing playlists and more.</p>\n"
+    },
+    {
+      "date": "2018-12-01",
+      "title": "Devoted Health",
+      "tech": [
+        "Gatsby",
+        "TypeScript",
+        "Algolia"
+      ],
+      "github": "",
+      "external": "https://www.devoted.com/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>A site for a revolutionary healthcare company, including an Algolia instant search integration</p>\n"
+    },
+    {
+      "date": "2018-10-01",
+      "title": "Flagship Pioneering",
+      "tech": [
+        "Craft CMS",
+        "Chart.js"
+      ],
+      "github": "",
+      "external": "https://www.flagshippioneering.com/",
+      "company": "Upstatement",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>A marketing site for an ambitious life sciences venture capital company.</p>\n"
+    },
+    {
+      "date": "2018-05-01",
+      "title": "blistabloc",
+      "tech": [
+        "WordPress",
+        "Timber",
+        "WooCommerce"
+      ],
+      "github": "",
+      "external": "https://blistabloc.com/",
+      "company": "Scout",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Custom WordPress theme and e-commerce site built with Timber and WooCommerce for blistabloc, a start-up selling the only reactive shoe insert that prevents blisters from forming.</p>\n"
+    },
+    {
+      "date": "2018-04-20",
+      "title": "Spotify’s Top Tracks of 2017",
+      "tech": [
+        "R",
+        "Spotify Web API"
+      ],
+      "github": "https://github.com/bchiang7/spotify-top-tracks-2017",
+      "external": "",
+      "company": "Northeastern",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>R Project for my Data Science class at Northeastern to analyze the top Spotify tracks of 2017 and their audio features.</p>\n"
+    },
+    {
+      "date": "2017-12-27",
+      "title": "Halcyon Theme",
+      "tech": [
+        "VS Code",
+        "Sublime Text",
+        "Atom",
+        "iTerm2",
+        "Hyper"
+      ],
+      "github": "https://github.com/bchiang7/halcyon-site",
+      "external": "https://halcyon-theme.netlify.com/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>A minimal, dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more. Available on <a href=\"https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Visual Studio Marketplace</a>, <a href=\"https://packagecontrol.io/packages/Halcyon%20Theme\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Package Control</a>, <a href=\"https://atom.io/themes/halcyon-syntax\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Atom Package Manager</a>, and <a href=\"https://www.npmjs.com/package/hyper-halcyon-theme\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">npm</a>.</p>\n"
+    },
+    {
+      "date": "2017-12-01",
+      "title": "Apple Music Embeddable Web Player Widget",
+      "tech": [
+        "MusicKit.js",
+        "JS",
+        "SCSS"
+      ],
+      "github": "",
+      "external": "https://tools.applemusic.com/en-us",
+      "company": "Apple",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Embeddable web player widget for Apple Music that lets users log in and listen to full song playback in the browser leveraging <a href=\"https://developer.apple.com/documentation/musickitjs\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">MusicKit.js</a>. Read more about this project on <a href=\"https://9to5mac.com/2018/06/03/apple-music-embeddable-web-player-listen-browser/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">9to5Mac</a>.</p>\n"
+    },
+    {
+      "date": "2017-11-01",
+      "title": "Apple Music Facebook Messenger Integration",
+      "tech": [
+        "Ember",
+        "JS",
+        "SCSS"
+      ],
+      "github": "",
+      "external": "https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming",
+      "company": "Apple",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Facebook Messenger chat bot extension featuring authentication and full song streaming from within the Messenger app. Read more about it on <a href=\"https://www.theverge.com/2017/10/5/16433770/facebook-messenger-apple-music-bot-song-streaming\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">The Verge</a>.</p>\n"
+    },
+    {
+      "date": "2017-10-01",
+      "title": "Personal Website V3",
+      "tech": [
+        "Jekyll",
+        "SCSS",
+        "JS"
+      ],
+      "github": "https://github.com/bchiang7/bchiang7.github.io",
+      "external": "https://bchiang7.github.io/v3/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Third iteration of my personal website built with Jekyll and hosted on GitHub Pages.</p>\n"
+    },
+    {
+      "date": "2017-08-01",
+      "title": "Interventions",
+      "tech": [
+        "Jekyll",
+        "SCSS",
+        "JS"
+      ],
+      "github": "",
+      "external": "https://interventions.design/",
+      "company": "Scout",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Interactive marketing website for Northeastern&#39;s first annual student-led design conference, Interventions.</p>\n"
+    },
+    {
+      "date": "2017-06-22",
+      "title": "Lonely Planet DBMS",
+      "tech": [
+        "Python",
+        "MySQL",
+        "Flask",
+        "JS"
+      ],
+      "github": "https://github.com/bchiang7/CS3200-Project",
+      "external": "",
+      "company": "Northeastern",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>A simple web application that allows users to filter through and leave reviews in a database of Lonely Planet&#39;s Top 500 Travel Destinations.</p>\n"
+    },
+    {
+      "date": "2017-04-03",
+      "title": "myNEU Redesign",
+      "tech": [
+        "Jekyll",
+        "SCSS",
+        "JS"
+      ],
+      "github": "https://github.com/bchiang7/Redesign-myNEU",
+      "external": "https://bchiang7.github.io/Redesign-myNEU/",
+      "company": "Northeastern",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Student web portal prototype built after conducting multiple rounds of user testing that aimed to improve the current portal to provide students at Northeastern University with a better user experience.</p>\n"
+    },
+    {
+      "date": "2017-03-01",
+      "title": "Crowd DJ",
+      "tech": [
+        "React",
+        "Firebase",
+        "Spotify API"
+      ],
+      "github": "https://github.com/crowddj/crowddj-react",
+      "external": "",
+      "company": "HackBeanpot 2017",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Web app that allows people to crowdsource a party&#39;s music queue. Allows people to request songs, upvote songs, rate songs, etc. so the DJ can see how the crowd is feeling and queue songs accordingly. Won Best UI/UX Design at Hackbeanpot 2017.</p>\n"
+    },
+    {
+      "date": "2016-12-01",
+      "title": "Personal Website V2",
+      "tech": [
+        "Jekyll",
+        "SCSS",
+        "JS"
+      ],
+      "github": "https://github.com/bchiang7/v2",
+      "external": "https://bchiang7.github.io/v2/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Second iteration of my personal website. Designed and developed with a conscious effort to avoid using any superfluous frameworks like Bootstrap.</p>\n"
+    },
+    {
+      "date": "2016-11-16",
+      "title": "Weather Widget",
+      "tech": [
+        "Node",
+        "Express",
+        "EJS"
+      ],
+      "github": "https://github.com/bchiang7/DemoWebApp",
+      "external": "http://quiet-dusk-89245.herokuapp.com/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Simple weather app made with Node.js, Express, and Heroku. Utilized the OpenWeatherMap API and Google Maps API.</p>\n"
+    },
+    {
+      "date": "2016-11-01",
+      "title": "Screentime 2.0",
+      "tech": [
+        "Cordova",
+        "Backbone",
+        "Marionette"
+      ],
+      "github": "",
+      "external": "https://starry.com/blog/product/whats-new-screentime-just-got-better-for-parents",
+      "company": "Starry",
+      "ios": "",
+      "android": "https://play.google.com/store/apps/details?id=com.starry.management&hl=en_US",
+      "showInProjects": true,
+      "html": "<p>Starry Station android app feature that provided users with the ability to easily filter content, pause the internet, and even create custom rules for blocking apps like Facebook and Twitter right from their phones.</p>\n"
+    },
+    {
+      "date": "2016-08-01",
+      "title": "React Profile",
+      "tech": [
+        "React",
+        "CSS"
+      ],
+      "github": "https://github.com/bchiang7/react-profile",
+      "external": "https://bchiang7.github.io/react-profile/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Online version of my 2016 resume made for fun. I was interested in learning React.js, so I found a simple tutorial and it spun into a weekend project.</p>\n"
+    },
+    {
+      "date": "2016-04-01",
+      "title": "CourseSource",
+      "tech": [
+        "Angular",
+        "Node",
+        "Express",
+        "MongoDB"
+      ],
+      "github": "https://github.com/bchiang7/WebDevSpring2016/tree/master/public/project",
+      "external": "",
+      "company": "Northeastern",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Web application built on the MEAN (MongoDB, Express, Angular, Node) stack with the intention of providing Northeastern students a better experience browsing the courses offered at Northeastern.</p>\n"
+    },
+    {
+      "date": "2016-03-01",
+      "title": "Personal Website V1",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JS",
+        "Bootstrap"
+      ],
+      "github": "https://github.com/bchiang7/v1",
+      "external": "https://bchiang7.github.io/v1/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>My first portfolio website I designed and built in 2014. I learned quite a bit about HTML, CSS, and SEO. Since then, I think my web development and design skills have improved immensely.</p>\n"
+    },
+    {
+      "date": "2016-01-01",
+      "title": "Fontipsums",
+      "tech": [
+        "HTML",
+        "SCSS"
+      ],
+      "github": "https://github.com/bchiang7/fontipsums/",
+      "external": "http://bchiang7.github.io/fontipsums/",
+      "company": "",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Simple website to display some of my favorite font pairings combined with some fun lorem ipsum variations found on the web.</p>\n"
+    },
+    {
+      "date": "2015-12-20",
+      "title": "NU Women in Tech",
+      "tech": [
+        "Jekyll",
+        "Bootstrap"
+      ],
+      "github": "https://github.com/nuwit/website",
+      "external": "https://nuwit.ccs.neu.edu/",
+      "company": "Northeastern",
+      "ios": "",
+      "android": "",
+      "showInProjects": true,
+      "html": "<p>Complete overhaul and redesign of NU Women in Tech’s club website using Jekyll, built while serving as web chair on the e-board.</p>\n"
+    },
+    {
+      "date": "2015-12-01",
+      "title": "One Card For All",
+      "tech": [
+        "HTML",
+        "SCSS",
+        "JS",
+        "jQuery"
+      ],
+      "github": "",
+      "external": "https://us.mullenlowe.com/work/one-card-for-all/",
+      "company": "MullenLowe",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Interactive holiday site for MullenLowe built around an algorithm that generated a holiday greeting to each and every person on the planet. Check out this short <a href=\"https://us.mullenlowe.com/work/one-card-for-all/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">video</a> describing the project.</p>\n"
+    },
+    {
+      "date": "2015-10-01",
+      "title": "JetBlue HumanKinda",
+      "tech": [
+        "Tumblr",
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "github": "",
+      "external": "https://us.mullenlowe.com/work/humankinda/",
+      "company": "MullenLowe",
+      "ios": "",
+      "android": "",
+      "showInProjects": false,
+      "html": "<p>Tumblr site complementing JetBlue&#39;s HumanKinda campaign and documentary. Includes an interactive quiz to determine how &quot;HumanKinda&quot; you are. Learn more about this project <a href=\"https://us.mullenlowe.com/work/humankinda/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">here</a>.</p>\n"
+    }
+  ],
+  "posts": [
+    {
+      "title": "Accessible Clickable Cards",
+      "description": "Clickable cards with multiple child links",
+      "date": "2021-04-21",
+      "draft": false,
+      "slug": "/pensieve/clickable-cards",
+      "tags": [
+        "Accessibility",
+        "CSS"
+      ],
+      "html": "<p><a href=\"https://codepen.io/bchiang7/pen/xxRBvgd?editors=1100\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Codepen Demo</a></p>\n<p>Card layout where the card itself isn&#39;t an anchor link, but the whole card is clickable (with a <code>:before</code> pseudo element on the main <code>&lt;a&gt;</code>). Links inside of the card are still clickable.</p>\n<h2 id=\"post-css\">CSS</h2>\n<div class=\"code-block\"><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#A2AABC\">.grid__item {</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">  &#x26;</span><span style=\"color:#A2AABC\">:hover,</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">  &#x26;</span><span style=\"color:#A2AABC\">:focus-within {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    background-color: #eee;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  }</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">  a</span><span style=\"color:#A2AABC\"> {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    position: relative;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    z-index: </span><span style=\"color:#FFAE57\">1</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  }</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">  h2</span><span style=\"color:#A2AABC\"> {</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">    a</span><span style=\"color:#A2AABC\"> {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      position: static;</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">      &#x26;</span><span style=\"color:#A2AABC\">:hover,</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">      &#x26;</span><span style=\"color:#A2AABC\">:focus {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        color: blue;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      }</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">      &#x26;</span><span style=\"color:#A2AABC\">:before {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        content: </span><span style=\"color:#A2AABC\">''</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        display: block;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        position: absolute;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        z-index: </span><span style=\"color:#FFAE57\">0</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        width: </span><span style=\"color:#FFAE57\">100%</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        height: </span><span style=\"color:#FFAE57\">100%</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        top: </span><span style=\"color:#FFAE57\">0</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        left: </span><span style=\"color:#FFAE57\">0</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        transition: background-color </span><span style=\"color:#FFAE57\">0.1s</span><span style=\"color:#A2AABC\"> ease-out;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        background-color: transparent;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      }</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    }</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  }</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">}</span></span></code></pre></div>"
+    },
+    {
+      "title": "Dark Mode Toggle",
+      "description": "Dark mode without the flash of default theme",
+      "date": "2021-04-21",
+      "draft": false,
+      "slug": "/pensieve/dark-mode-toggle",
+      "tags": [
+        "Theming",
+        "Dark Mode"
+      ],
+      "html": "<p>Dark mode toggle without the flash of default theme. Important bits:</p>\n<ul>\n<li>CSS variables for color theming</li>\n<li>Put <code>data-theme</code> attribute on <code>&lt;html&gt;</code>, not <code>&lt;body&gt;</code>, so we can run the JS before the DOM finishes rendering</li>\n<li>Run local storage check in the <code>&lt;head&gt;</code></li>\n<li>JS for toggle button click handler can come after render</li>\n</ul>\n<h2 id=\"post-html\">HTML</h2>\n<div class=\"code-block\"><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#A2AABC\">&#x3C;!</span><span style=\"color:#5CCFE6\">DOCTYPE</span><span style=\"color:#A2AABC\"> html></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">&#x3C;</span><span style=\"color:#5CCFE6\">html</span><span style=\"color:#A2AABC\"> lang=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">en</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\"> data-theme=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">light</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  &#x3C;</span><span style=\"color:#5CCFE6\">head</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;</span><span style=\"color:#5CCFE6\">meta</span><span style=\"color:#A2AABC\"> charset=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">utf-8</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\"> /></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;</span><span style=\"color:#5CCFE6\">meta</span><span style=\"color:#A2AABC\"> name=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">viewport</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\"> content=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">width=device-width, initial-scale=1.0</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\"> /></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    ...</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;</span><span style=\"color:#5CCFE6\">script</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC;font-style:italic\">      //</span><span style=\"color:#5B6779;font-style:italic\"> If there's a theme stored in localStorage, use it on the &#x3C;html></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      const </span><span style=\"color:#C3A6FF\">localStorageTheme</span><span style=\"color:#5CCFE6\"> =</span><span style=\"color:#C3A6FF\"> localStorage</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">getItem</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">theme</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"><span style=\"color:#FFAE57\">      if</span><span style=\"color:#A2AABC\"> (</span><span style=\"color:#C3A6FF\">localStorageTheme</span><span style=\"color:#A2AABC\">) {</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">        document</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#C3A6FF\">documentElement</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">setAttribute</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">data-theme</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, </span><span style=\"color:#C3A6FF\">localStorageTheme</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      }</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;/</span><span style=\"color:#5CCFE6\">script</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  &#x3C;/</span><span style=\"color:#5CCFE6\">head</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  &#x3C;</span><span style=\"color:#5CCFE6\">body</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;</span><span style=\"color:#5CCFE6\">div</span><span style=\"color:#A2AABC\"> class=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">theme-toggle</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      &#x3C;</span><span style=\"color:#5CCFE6\">button</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        class=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">theme-toggle-btn js-theme-toggle</span><span style=\"color:#A2AABC\">\"</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        aria-label=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">Activate dark mode</span><span style=\"color:#A2AABC\">\"</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">        title=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">Activate dark mode</span><span style=\"color:#A2AABC\">\"</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      ></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC;font-style:italic\">        &#x3C;!--</span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">        &#x3C;svg class=\"light-mode\"></span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">          &#x3C;use xlink:href=\"#sun\">&#x3C;/use></span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">        &#x3C;/svg></span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">        &#x3C;svg class=\"dark-mode\"></span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">          &#x3C;use xlink:href=\"#moon\">&#x3C;/use></span></span>\n<span class=\"line\"><span style=\"color:#5B6779;font-style:italic\">        &#x3C;/svg></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC;font-style:italic\">        --></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">      &#x3C;/</span><span style=\"color:#5CCFE6\">button</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;/</span><span style=\"color:#5CCFE6\">div</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">    &#x3C;</span><span style=\"color:#5CCFE6\">script</span><span style=\"color:#A2AABC\"> src=</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#BAE67E\">app.js</span><span style=\"color:#A2AABC\">\"</span><span style=\"color:#A2AABC\">>&#x3C;/</span><span style=\"color:#5CCFE6\">script</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  &#x3C;/</span><span style=\"color:#5CCFE6\">body</span><span style=\"color:#A2AABC\">></span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">&#x3C;/</span><span style=\"color:#5CCFE6\">html</span><span style=\"color:#A2AABC\">></span></span></code></pre></div><h2 id=\"post-css-variables\">CSS Variables</h2>\n<div class=\"code-block\"><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#A2AABC\">:root {</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  --bg</span><span style=\"color:#A2AABC\">: #ffffff;</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  --text</span><span style=\"color:#A2AABC\">: #000000;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">}</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">[data-theme</span><span style=\"color:#5CCFE6\">=</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">dark</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">] {</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  --bg</span><span style=\"color:#A2AABC\">: #000000;</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  --text</span><span style=\"color:#A2AABC\">: #ffffff;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">}</span></span></code></pre></div><h2 id=\"post-javascript\">JavaScript</h2>\n<div class=\"code-block\"><div class=\"code-title\">app.js</div><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#A2AABC\">const </span><span style=\"color:#C3A6FF\">themeToggleBtn</span><span style=\"color:#5CCFE6\"> =</span><span style=\"color:#C3A6FF\"> document</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">querySelector</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">.js-theme-toggle</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">themeToggleBtn</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">addEventListener</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">click</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, () => </span><span style=\"color:#FFD580\">onToggleClick</span><span style=\"color:#A2AABC\">());</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">const </span><span style=\"color:#FFD580\">onToggleClick</span><span style=\"color:#5CCFE6\"> =</span><span style=\"color:#A2AABC\"> () => {</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  const { </span><span style=\"color:#C3A6FF\">theme</span><span style=\"color:#A2AABC\"> } </span><span style=\"color:#5CCFE6\">=</span><span style=\"color:#C3A6FF\"> document</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#C3A6FF\">documentElement</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#C3A6FF\">dataset</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  const </span><span style=\"color:#C3A6FF\">themeTo</span><span style=\"color:#5CCFE6\"> =</span><span style=\"color:#C3A6FF\"> theme</span><span style=\"color:#5CCFE6\"> &#x26;&#x26;</span><span style=\"color:#C3A6FF\"> theme</span><span style=\"color:#5CCFE6\"> ===</span><span style=\"color:#A2AABC\"> '</span><span style=\"color:#BAE67E\">light</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#5CCFE6\"> ?</span><span style=\"color:#A2AABC\"> '</span><span style=\"color:#BAE67E\">dark</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#5CCFE6\"> :</span><span style=\"color:#A2AABC\"> '</span><span style=\"color:#BAE67E\">light</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">  const </span><span style=\"color:#C3A6FF\">label</span><span style=\"color:#5CCFE6\"> =</span><span style=\"color:#A2AABC\"> `</span><span style=\"color:#BAE67E\">Activate </span><span style=\"color:#A2AABC\">${</span><span style=\"color:#C3A6FF\">theme</span><span style=\"color:#A2AABC\">}</span><span style=\"color:#BAE67E\"> mode</span><span style=\"color:#A2AABC\">`</span><span style=\"color:#A2AABC\">;</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  document</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#C3A6FF\">documentElement</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">setAttribute</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">data-theme</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, </span><span style=\"color:#C3A6FF\">themeTo</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  localStorage</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">setItem</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">theme</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, </span><span style=\"color:#C3A6FF\">themeTo</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  themeToggleBtn</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">setAttribute</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">aria-label</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, </span><span style=\"color:#C3A6FF\">label</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"><span style=\"color:#C3A6FF\">  themeToggleBtn</span><span style=\"color:#A2AABC\">.</span><span style=\"color:#FFD580\">setAttribute</span><span style=\"color:#A2AABC\">(</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">title</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC\">, </span><span style=\"color:#C3A6FF\">label</span><span style=\"color:#A2AABC\">);</span></span>\n<span class=\"line\"><span style=\"color:#A2AABC\">};</span></span></code></pre></div><h2 id=\"post-resources\">Resources</h2>\n<ul>\n<li><a href=\"https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://css-tricks.com/a-complete-guide-to-dark-mode-on-the-web/</a></li>\n<li><a href=\"https://css-tricks.com/flash-of-inaccurate-color-theme-fart/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://css-tricks.com/flash-of-inaccurate-color-theme-fart/</a></li>\n<li><a href=\"https://mxb.dev/blog/color-theme-switcher/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://mxb.dev/blog/color-theme-switcher/</a></li>\n<li><a href=\"https://www.joshwcomeau.com/react/dark-mode/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://www.joshwcomeau.com/react/dark-mode/</a></li>\n<li><a href=\"https://web.dev/prefers-color-scheme/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://web.dev/prefers-color-scheme/</a></li>\n</ul>\n"
+    },
+    {
+      "title": "Docker Compose Error",
+      "description": "docker-compose version discrepancies",
+      "date": "2019-12-13",
+      "draft": false,
+      "slug": "/pensieve/docker-error",
+      "tags": [
+        "WordPress",
+        "Docker"
+      ],
+      "html": "<h2 id=\"post-problem\">Problem</h2>\n<p>Recently while updating with <a href=\"https://github.com/Upstatement/skela-wp-theme\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Skela</a> with webpack, I encountered a weird error where I wasn&#39;t able to run a simple script:</p>\n<div class=\"code-block\"><div class=\"code-title\">bin/composer</div><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#A2AABC;font-style:italic\">#!/bin/bash</span></span>\n<span class=\"line\"><span style=\"color:#FFD580\">docker-compose</span><span style=\"color:#BAE67E\"> exec</span><span style=\"color:#BAE67E\"> -w</span><span style=\"color:#BAE67E\"> /var/www/html/wp-content/themes/skela</span><span style=\"color:#BAE67E\"> wordpress</span><span style=\"color:#BAE67E\"> composer</span><span style=\"color:#A2AABC\"> \"</span><span style=\"color:#C3A6FF\">$@</span><span style=\"color:#A2AABC\">\"</span></span></code></pre></div><p>When trying to run this script via <code>./bin/composer install</code>, I got this error in my terminal:</p>\n<div class=\"code-block\"><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#FFD580\">ERROR:</span><span style=\"color:#BAE67E\"> Setting</span><span style=\"color:#BAE67E\"> workdir</span><span style=\"color:#BAE67E\"> for</span><span style=\"color:#BAE67E\"> exec</span><span style=\"color:#BAE67E\"> is</span><span style=\"color:#BAE67E\"> not</span><span style=\"color:#BAE67E\"> supported</span><span style=\"color:#BAE67E\"> in</span><span style=\"color:#BAE67E\"> API</span><span style=\"color:#5CCFE6\"> &#x3C;</span><span style=\"color:#FFAE57\"> 1.35</span><span style=\"color:#A2AABC\"> (1.30)</span></span></code></pre></div><p>The error was coming from the <code>-w</code> flag in the <code>docker-compose exec</code> command in the <code>composer</code> script.</p>\n<h2 id=\"post-solution\">Solution</h2>\n<p>Turns The fix was to update the version in my <code>docker-compose.yml</code> file to from version <code>3.5</code> to <code>3.6</code>. It&#39;s strange because 3.5 isn&#39;t anywhere close to the API version <code>1.35</code> from the error message 🤷‍♀️</p>\n<div class=\"code-block\"><div class=\"code-title\">docker-compose.yml</div><pre class=\"shiki portfolio\" style=\"background-color:#112340;color:#a2aabc\" tabindex=\"0\"><code><span class=\"line\"><span style=\"color:#5CCFE6\">version</span><span style=\"color:#A2AABC\">: </span><span style=\"color:#A2AABC\">'</span><span style=\"color:#BAE67E\">3.6</span><span style=\"color:#A2AABC\">'</span><span style=\"color:#A2AABC;font-style:italic\"> #</span><span style=\"color:#5B6779;font-style:italic\"> highlight-line</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">services</span><span style=\"color:#A2AABC\">:</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">  wordpress</span><span style=\"color:#A2AABC\">:</span></span>\n<span class=\"line\"><span style=\"color:#5CCFE6\">    build</span><span style=\"color:#A2AABC\">:</span></span></code></pre></div>"
+    },
+    {
+      "title": "WordPress Publishing Error",
+      "description": "Trying to create a simple post in WordPress",
+      "date": "2019-12-03",
+      "draft": false,
+      "slug": "/pensieve/wordpress-publish-error",
+      "tags": [
+        "WordPress"
+      ],
+      "html": "<h2 id=\"post-problem\">Problem</h2>\n<p>Recently while working on a WordPress project with <a href=\"https://github.com/Upstatement/ups-dock\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">Ups Dock</a>, I encountered a weird error where I wasn&#39;t able to update or publish a simple post in my local WP admin.</p>\n<p>It looked something like this:</p>\n<p><img src=\"/images/posts/wordpress-publish-error/draft-fail.png\" alt=\"Draft fail\" loading=\"lazy\" /></p>\n<p>Sometimes the error message would be slightly more helpful: <code>Publishing failed. Error message: The response is not a valid JSON response.</code></p>\n<p><img src=\"/images/posts/wordpress-publish-error/publish-error.png\" alt=\"Publish error\" loading=\"lazy\" /></p>\n<p>And if I popped open the console, I saw these errors:</p>\n<p><img src=\"/images/posts/wordpress-publish-error/console-errors.png\" alt=\"Console errors\" loading=\"lazy\" /></p>\n<h2 id=\"post-solution\">Solution</h2>\n<p>Since the error message had to do with a JSON response, I initially thought it was a Gutenberg or ACF issue. But it turned out this was happening because I was on the https WP admin (i.e. <a href=\"https://project.ups.dock/wp-admin\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">https://project.ups.dock/wp-admin</a>), not the unsecure WP admin (<a href=\"http://project.ups.dock/wp-admin\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">http://project.ups.dock/wp-admin</a>).</p>\n<p>It was a CORS error!! I was trying to modify a non-https domain from a https domain. Switching to a non-https WP admin allowed me to publish posts with no problem.</p>\n"
+    }
+  ],
+  "tags": [
+    {
+      "name": "WordPress",
+      "slug": "word-press",
+      "count": 2
+    },
+    {
+      "name": "Accessibility",
+      "slug": "accessibility",
+      "count": 1
+    },
+    {
+      "name": "CSS",
+      "slug": "css",
+      "count": 1
+    },
+    {
+      "name": "Dark Mode",
+      "slug": "dark-mode",
+      "count": 1
+    },
+    {
+      "name": "Docker",
+      "slug": "docker",
+      "count": 1
+    },
+    {
+      "name": "Theming",
+      "slug": "theming",
+      "count": 1
+    }
+  ]
+}

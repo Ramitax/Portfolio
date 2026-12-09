@@ -1,8 +1,10 @@
 import { RenderMode, ServerRoute } from '@angular/ssr';
+import { contentServerRoutes } from './data/routes.server.generated';
 
-// Every route is prerendered; dynamic post/tag routes are appended by the
-// routes server file once the content pipeline (Phase 2) generates them.
+// Static shell routes; content routes (posts/tags) are generated from content.json
+// by scripts/generate-routes.mjs into data/routes.server.generated.ts.
 export const serverRoutes: ServerRoute[] = [
+  ...contentServerRoutes,
   {
     path: '',
     renderMode: RenderMode.Prerender,
