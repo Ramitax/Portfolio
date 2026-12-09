@@ -123,12 +123,16 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
         &:hover,
         &:focus {
-          background: transparent;
+          outline: 0;
+          transform: translate(-4px, -4px);
 
-          &::after,
+          &::after {
+            transform: translate(8px, 8px);
+          }
+
           .img {
-            background: transparent;
             filter: none;
+            mix-blend-mode: normal;
           }
         }
 
@@ -160,14 +164,17 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
     }
 
     .img {
+      position: relative;
       background-image: url('/images/me-full.webp');
       background-size: cover;
       background-position: center;
       display: block;
       width: 100%;
+      aspect-ratio: 1 / 1;
       border-radius: var(--border-radius);
       mix-blend-mode: multiply;
-      filter: grayscale(100%) contrast(1) brightness(90%);
+      filter: grayscale(100%) contrast(1);
+      transition: var(--transition);
     }
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,

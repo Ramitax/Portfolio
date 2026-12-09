@@ -37,10 +37,17 @@ import { config } from '../../../config';
     @use 'styles/mixins' as *;
 
     .hero {
-      @include flex-between;
+      @include flex-center;
       flex-direction: column;
       align-items: flex-start;
       min-height: 100vh;
+      height: 100vh;
+      padding: 0;
+
+      @media (max-height: 700px) and (min-width: 700px), (max-width: 360px) {
+        height: auto;
+        padding-top: var(--nav-height);
+      }
 
       h1 {
         margin: 0 0 30px 4px;

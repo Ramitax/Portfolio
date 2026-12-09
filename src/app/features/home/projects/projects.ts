@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ViewEncapsulation, computed, inject, signal } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 import { RouterLink } from '@angular/router';
@@ -17,7 +17,7 @@ const GRID_LIMIT = 6;
   imports: [RouterLink, RevealDirective, IconFolder, IconGitHub, IconExternal],
   template: `
     <section id="work" class="projects">
-      <h2 class="numbered-heading" appReveal>Other Noteworthy Projects</h2>
+      <h2 class="projects-heading" appReveal>Other Noteworthy Projects</h2>
 
       <a class="archive-link" routerLink="/archive" appReveal>view the archive</a>
 
@@ -69,6 +69,18 @@ const GRID_LIMIT = 6;
   `,
   styles: `
     @use 'styles/mixins' as *;
+
+    .projects {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .projects-heading {
+      font-size: clamp(24px, 5vw, var(--fz-heading));
+      color: var(--lightest-slate);
+      font-weight: 600;
+    }
 
     .archive-link {
       @include inline-link;
@@ -203,9 +215,11 @@ const GRID_LIMIT = 6;
     .more-button {
       @include small-button;
       margin: 80px auto 0;
-      display: block;
     }
   `,
+  // None: markdown HTML injected with [innerHTML] must receive the
+  // inline-link styles from the global stylesheet.
+  encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Projects {

@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, ElementRef, computed, inject, signal, viewChildren } from '@angular/core';
+import { ViewEncapsulation } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
@@ -220,6 +221,9 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
       }
     }
   `,
+  // None: markdown HTML injected with [innerHTML] must receive the
+  // fancy-list / inline-link styles (they live in the global stylesheet).
+  encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Jobs {

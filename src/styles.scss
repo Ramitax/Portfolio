@@ -192,7 +192,7 @@ main {
   position: relative;
   margin: 10px 0 40px;
   width: 100%;
-  font-size: clamp(26px, 3vw, var(--fz-heading));
+  font-size: clamp(26px, 5vw, var(--fz-heading));
   white-space: nowrap;
 
   &::before {
@@ -223,6 +223,61 @@ main {
       width: 0;
       margin: 0;
     }
+  }
+}
+
+// ---------- Markdown content styles (injected via [innerHTML]; components
+// using them compile with ViewEncapsulation.None) ----------
+.fancy-list {
+  @include reset-list;
+  font-size: var(--fz-lg);
+
+  li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 10px;
+
+    &::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+    }
+  }
+}
+
+// Links inside injected markdown get the animated inline-link treatment
+.tab-panel div a,
+.project-description a {
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  position: relative;
+  color: inherit;
+  transition: var(--transition);
+  cursor: pointer;
+
+  &:hover,
+  &:focus {
+    color: var(--green);
+    outline: none;
+  }
+
+  &::after {
+    content: '';
+    display: block;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    background: var(--green);
+    transition: var(--transition);
+  }
+
+  &:hover::after,
+  &:focus::after {
+    width: 100%;
   }
 }
 
@@ -277,21 +332,22 @@ main {
 }
 
 // ---------- Links ----------
+// Base: links inherit color (nav, rails, cards); hover turns green.
 a {
-  color: var(--green);
+  color: inherit;
   text-decoration: none;
   text-decoration-skip-ink: auto;
 
   &:hover,
   &:focus {
-    text-decoration: underline;
+    color: var(--green);
   }
 }
 
-// Links inside running text are always underlined (a11y: distinguishable
-// without relying on color alone)
-p a,
-li a {
+// Links inside running text are green and always underlined
+// (distinguishable without relying on color alone), as in the original.
+p a {
+  color: var(--green);
   text-decoration: underline;
   text-decoration-color: var(--green);
   text-underline-offset: 3px;
