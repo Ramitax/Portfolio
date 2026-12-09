@@ -288,6 +288,16 @@ a {
   }
 }
 
+// Links inside running text are always underlined (a11y: distinguishable
+// without relying on color alone)
+p a,
+li a {
+  text-decoration: underline;
+  text-decoration-color: var(--green);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
 // ---------- A11y ----------
 :focus-visible {
   outline: 2px dashed var(--dark-slate);

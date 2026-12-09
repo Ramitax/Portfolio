@@ -52,14 +52,20 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
 
             <div class="project-image">
               <a [href]="project.external || project.github || '#'">
-                <img
-                  class="img"
-                  [src]="project.cover"
-                  [alt]="project.title"
-                  width="700"
-                  height="438"
-                  loading="lazy"
-                />
+                <picture>
+                  @if (project.cover) {
+                    <source [srcset]="optimizedSrcset(project.cover)" type="image/webp" />
+                    <source [srcset]="optimizedSrcset(project.cover, 'avif')" type="image/avif" />
+                  }
+                  <img
+                    class="img"
+                    [src]="project.cover"
+                    [alt]="project.title"
+                    width="700"
+                    height="438"
+                    loading="lazy"
+                  />
+                </picture>
               </a>
             </div>
           </li>
@@ -83,7 +89,7 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
       position: relative;
       display: grid;
       grid-gap: 10px;
-      grid-template-columns: repeat(12, 1fr);
+      grid-template-columns: repeat(12, minmax(0, 1fr));
       align-items: center;
 
       @media (max-width: 768px) {
@@ -354,4 +360,12 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
 export class Featured {
   private readonly content = inject(ContentService);
   readonly featured = computed(() => this.content.featured);
+
+  /** WebP/AVIF srcset from the sharp-optimized variants next to the original. */
+  optimizedSrcset(cover: string, format: 'webp' | 'avif' = 'webp'): string {
+    const parsed = cover.replace(/\.(png|jpe?g)$/i, '');
+    return [1000, 700, 400]
+      .map((w) => `${parsed}-${w}w.${format} ${w}w`)
+      .join(', ');
+  }
 }

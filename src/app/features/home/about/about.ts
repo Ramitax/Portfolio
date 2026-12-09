@@ -61,7 +61,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
     .inner {
       display: grid;
-      grid-template-columns: 3fr 2fr;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
       gap: 50px;
 
       @media (max-width: 768px) {
@@ -160,7 +160,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
     }
 
     .img {
-      background-image: url('/images/me-700w.webp');
+      background-image: url('/images/me-full.webp');
       background-size: cover;
       background-position: center;
       display: block;

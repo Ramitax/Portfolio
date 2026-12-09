@@ -27,8 +27,10 @@
 
 @mixin inline-link {
   display: inline-block;
-  text-decoration: none;
+  text-decoration: underline;
   text-decoration-skip-ink: auto;
+  text-decoration-color: var(--light-slate);
+  text-underline-offset: 2px;
   position: relative;
   color: inherit;
   transition: var(--transition);
@@ -46,7 +48,7 @@
     bottom: 0;
     left: 0;
     height: 2px;
-    background: var(--light-slate);
+    background: var(--green);
     transition: var(--transition);
   }
 
