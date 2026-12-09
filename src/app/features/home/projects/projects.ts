@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ViewEncapsulation, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 import { RouterLink } from '@angular/router';
@@ -87,6 +87,10 @@ const GRID_LIMIT = 6;
       font-family: var(--font-mono);
       font-size: var(--fz-sm);
       margin-top: -10px;
+
+      &::after {
+        bottom: 0.1em;
+      }
     }
 
     .projects-grid {
@@ -186,7 +190,7 @@ const GRID_LIMIT = 6;
         color: var(--light-slate);
         font-size: 17px;
 
-        a {
+        ::ng-deep a {
           @include inline-link;
         }
       }
@@ -217,9 +221,6 @@ const GRID_LIMIT = 6;
       margin: 80px auto 0;
     }
   `,
-  // None: markdown HTML injected with [innerHTML] must receive the
-  // inline-link styles from the global stylesheet.
-  encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Projects {

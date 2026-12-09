@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ViewEncapsulation, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 import { IconExternal } from '../../../shared/icons/feather-icons';
@@ -229,10 +229,10 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
           box-shadow: none;
         }
 
-        a {
+        ::ng-deep a {
           @include inline-link;
         }
-        strong {
+        ::ng-deep strong {
           color: var(--white);
           font-weight: normal;
         }
@@ -355,9 +355,6 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
       }
     }
   `,
-  // None: markdown HTML injected with [innerHTML] must receive the
-  // inline-link / box-shadow styles from the global stylesheet.
-  encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Featured {

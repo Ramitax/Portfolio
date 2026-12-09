@@ -63,7 +63,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
     .email-link {
       @include big-button;
-      margin: 50px auto 0;
+      margin-top: 50px;
     }
   `,
   changeDetection: ChangeDetectionStrategy.OnPush,

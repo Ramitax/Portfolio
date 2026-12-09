@@ -9,6 +9,21 @@
   }
 }
 
+@mixin link {
+  display: inline-block;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  color: inherit;
+  position: relative;
+  transition: var(--transition);
+
+  &:hover,
+  &:focus {
+    color: var(--green);
+    outline: 0;
+  }
+}
+
 @mixin green-link {
   display: inline-block;
   text-decoration: none;
@@ -27,28 +42,26 @@
 
 @mixin inline-link {
   display: inline-block;
-  text-decoration: underline;
-  text-decoration-skip-ink: auto;
-  text-decoration-color: var(--light-slate);
-  text-underline-offset: 2px;
   position: relative;
-  color: inherit;
+  color: var(--green);
   transition: var(--transition);
   cursor: pointer;
 
+  &:hover,
   &:focus {
-    outline: none;
+    color: var(--green);
+    outline: 0;
   }
 
   &::after {
     content: '';
     display: block;
     width: 0;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 2px;
-    background: var(--green);
+    height: 1px;
+    position: relative;
+    bottom: 0.37em;
+    background-color: var(--green);
+    opacity: 0.5;
     transition: var(--transition);
   }
 

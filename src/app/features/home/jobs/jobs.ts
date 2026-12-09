@@ -1,5 +1,4 @@
 import { ChangeDetectionStrategy, Component, ElementRef, computed, inject, signal, viewChildren } from '@angular/core';
-import { ViewEncapsulation } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
@@ -54,7 +53,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
                 </span>
               </h3>
               <p class="range">{{ job.range }}</p>
-              <div [innerHTML]="job.html"></div>
+              <div class="panel-content" [innerHTML]="job.html"></div>
             </div>
           }
         </div>
@@ -105,7 +104,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
     }
 
     .tab-button {
-      @include green-link;
+      @include link;
       display: flex;
       align-items: center;
       width: 100%;
@@ -189,8 +188,13 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
         animation: fade 250ms var(--easing);
       }
 
-      ul {
+      // markdown HTML is projected without scoping; reach it with ng-deep
+      ::ng-deep ul {
         @include fancy-list;
+      }
+
+      ::ng-deep a {
+        @include inline-link;
       }
 
       h3 {
@@ -221,9 +225,6 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
       }
     }
   `,
-  // None: markdown HTML injected with [innerHTML] must receive the
-  // fancy-list / inline-link styles (they live in the global stylesheet).
-  encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Jobs {

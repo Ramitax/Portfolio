@@ -1,13 +1,12 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { RevealDirective } from '../../shared/directives/reveal.directive';
 
 /**
  * 404 page (port of 404.js): fadeup entrance with navDelay.
  */
 @Component({
   selector: 'app-not-found',
-  imports: [RouterLink, RevealDirective],
+  imports: [RouterLink],
   template: `
     <main class="container fill-height">
       <div class="fadeup" [class.mounted]="mounted()">

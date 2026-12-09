@@ -62,9 +62,9 @@ import { config } from '../../../config';
       }
 
       h2 {
+        margin: 0 0 10px;
         font-size: 80px;
         line-height: 1.1;
-        margin: 0;
 
         @media (max-width: 480px) {
           font-size: 45px;
@@ -72,8 +72,9 @@ import { config } from '../../../config';
       }
 
       h3 {
+        margin: 5px 0 10px;
         font-size: 70px;
-        line-height: 1.1;
+        line-height: 0.9;
         color: var(--slate);
 
         @media (max-width: 480px) {
