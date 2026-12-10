@@ -25,10 +25,10 @@ export const config = {
   ] as const,
 
   navLinks: [
-    { label: 'About', url: '/#about' },
-    { label: 'Experience', url: '/#jobs' },
-    { label: 'Work', url: '/#projects' },
-    { label: 'Contact', url: '/#contact' },
+    { key: 'nav.about', url: '/#about' },
+    { key: 'nav.experience', url: '/#jobs' },
+    { key: 'nav.work', url: '/#projects' },
+    { key: 'nav.contact', url: '/#contact' },
   ] as const,
 
   // External URLs used across the site (single source of truth)

@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { RouterLink } from '@angular/router';
 
 /**
@@ -6,7 +7,7 @@ import { RouterLink } from '@angular/router';
  */
 @Component({
   selector: 'app-not-found',
-  imports: [RouterLink],
+  imports: [RouterLink, TPipe],
   templateUrl: 'not-found.html',
   styleUrl: 'not-found.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

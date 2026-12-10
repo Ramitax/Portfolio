@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "work": "Trabajo",
+    "contact": "Contacto",
+    "resume": "Resume",
+    "menu": "Menú",
+    "home": "Inicio"
+  },
+  "hero": {
+    "greeting": "Hola, mi nombre es",
+    "tagline1": "Construyo cosas para la web.",
+    "intro": "Soy ingeniera de software especializada en construir (y ocasionalmente diseñar) experiencias digitales excepcionales. Actualmente me enfoco en construir productos accesibles y centrados en las personas en",
+    "cta": "¡Mirá mi curso!"
+  },
+  "about": {
+    "heading": "Sobre mí",
+    "p1": "¡Hola! Mi nombre es Brittany y disfruto creando cosas que viven en internet. Mi interés en el desarrollo web empezó en 2012 cuando decidí editar temas personalizados de Tumblr — resultó que armar un botón de reblog personalizado me enseñó mucho sobre HTML y CSS.",
+    "p2a": "Avanzando hasta hoy, tuve el privilegio de trabajar en",
+    "p2b": "una agencia de publicidad",
+    "p2c": "una start-up",
+    "p2d": "una corporación gigante",
+    "p2e": "un estudio de diseño dirigido por estudiantes",
+    "p2f": "Mi enfoque actual es construir productos y experiencias digitales accesibles e inclusivas en",
+    "p2g": "para una variedad de clientes.",
+    "p3a": "También recientemente",
+    "p3b": "lancé un curso",
+    "p3c": "que cubre todo lo que necesitás para construir una app web con la API de Spotify usando Node y React.",
+    "p4": "Estas son algunas de las tecnologías con las que vengo trabajando:",
+    "skills": ["JavaScript (ES6+)", "TypeScript", "React", "Eleventy", "Node.js", "WordPress"],
+    "headshotAlt": "Foto de perfil"
+  },
+  "jobs": {
+    "heading": "Dónde trabajé",
+    "tablistLabel": "Pestañas de trabajo",
+    "at": "@",
+    "featuredAt": "en"
+  },
+  "featured": {
+    "heading": "Algunas cosas que construí",
+    "overline": "Proyecto destacado",
+    "learnMore": "Saber más",
+    "githubLink": "Link de GitHub",
+    "externalLink": "Link externo",
+    "courseLink": "Link del curso"
+  },
+  "projects": {
+    "heading": "Otros proyectos destacados",
+    "viewArchive": "ver el archivo",
+    "showMore": "Ver más",
+    "showLess": "Ver menos",
+    "githubLink": "Link de GitHub",
+    "externalLink": "Link externo"
+  },
+  "contact": {
+    "overline": "¿Qué sigue?",
+    "heading": "Contacto",
+    "body": "Aunque no estoy buscando nuevas oportunidades actualmente, mi inbox siempre está abierto. Si tenés una pregunta o simplemente querés saludar, ¡voy a hacer mi mejor esfuerzo por responderte!",
+    "cta": "Decí hola"
+  },
+  "archive": {
+    "heading": "Archivo",
+    "subtitle": "Una gran lista de cosas en las que trabajé",
+    "year": "Año",
+    "title": "Título",
+    "madeAt": "Hecho en",
+    "builtWith": "Construido con",
+    "link": "Link",
+    "externalLink": "Link externo",
+    "githubLink": "Link de GitHub"
+  },
+  "pensieve": {
+    "heading": "Pensieve",
+    "subtitle": "una colección de recuerdos",
+    "allMemories": "Todos los recuerdos",
+    "tagsHeading": "Tags",
+    "viewAllTags": "Ver todos los tags",
+    "tagged": "Etiquetado"
+  },
+  "notFound": {
+    "code": "404",
+    "heading": "Página no encontrada",
+    "goHome": "Volver al inicio"
+  },
+  "footer": {
+    "credit": "Diseñado y construido por Brittany Chiang",
+    "language": "Idioma"
+  },
+  "loader": {
+    "logoAlt": "Logo de carga"
+  }
+}

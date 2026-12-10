@@ -1,38 +1,49 @@
 <footer class="footer">
-      <div class="social">
-        <ul>
-          @for (social of socials; track social.url) {
-            <li>
-              <a [href]="social.url" [attr.aria-label]="social.name" target="_blank" rel="noreferrer">
-                @switch (social.name) {
-                  @case ('GitHub') { <svg app-icon-github aria-hidden="true"></svg> }
-                  @case ('Instagram') { <svg app-icon-instagram aria-hidden="true"></svg> }
-                  @case ('Twitter') { <svg app-icon-twitter aria-hidden="true"></svg> }
-                  @case ('Linkedin') { <svg app-icon-linkedin aria-hidden="true"></svg> }
-                  @case ('Codepen') { <svg app-icon-codepen aria-hidden="true"></svg> }
-                }
-              </a>
-            </li>
-          }
-        </ul>
-      </div>
+  <div class="social">
+    <ul>
+      @for (social of socials; track social.url) {
+        <li>
+          <a [href]="social.url" [attr.aria-label]="social.name" target="_blank" rel="noreferrer">
+            @switch (social.name) {
+              @case ('GitHub') { <svg app-icon-github aria-hidden="true"></svg> }
+              @case ('Instagram') { <svg app-icon-instagram aria-hidden="true"></svg> }
+              @case ('Twitter') { <svg app-icon-twitter aria-hidden="true"></svg> }
+              @case ('Linkedin') { <svg app-icon-linkedin aria-hidden="true"></svg> }
+              @case ('Codepen') { <svg app-icon-codepen aria-hidden="true"></svg> }
+            }
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
 
-      <div class="credit">
-        <a [href]="repoUrl">
-          <div>Designed &amp; Built by Brittany Chiang</div>
-          @if (stars() && forks()) {
-            <div class="github-stats">
-              <span>
-                <svg app-icon-star aria-hidden="true"></svg>
-                <span>{{ stars() }}</span>
-              </span>
-              <span>
-                <svg app-icon-fork aria-hidden="true"></svg>
-                <span>{{ forks() }}</span>
-              </span>
-            </div>
-          }
-        </a>
-      </div>
-    </footer>
-  
+  <div class="credit">
+    <a [href]="repoUrl">
+      <div>{{ 'footer.credit' | t }}</div>
+      @if (stars() && forks()) {
+        <div class="github-stats">
+          <span>
+            <svg app-icon-star aria-hidden="true"></svg>
+            <span>{{ stars() }}</span>
+          </span>
+          <span>
+            <svg app-icon-fork aria-hidden="true"></svg>
+            <span>{{ forks() }}</span>
+          </span>
+        </div>
+      }
+    </a>
+
+    <div class="lang-switcher" role="group" [attr.aria-label]="'footer.language' | t">
+      @for (lang of i18n.available; track lang) {
+        <button
+          type="button"
+          class="lang-button"
+          [class.active]="i18n.language() === lang"
+          (click)="i18n.setLanguage(lang)">
+          {{ lang.toUpperCase() }}
+        </button>
+      }
+    </div>
+  </div>
+</footer>

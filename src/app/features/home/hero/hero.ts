@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, signal } from '@angular/core';
 import { config } from '../../../config';
+import { TPipe } from '../../../shared/pipes/t.pipe';
 
 /**
  * Hero: intro stagger (port of hero.js). Content is placeholder data from
@@ -7,7 +8,7 @@ import { config } from '../../../config';
  */
 @Component({
   selector: 'app-hero',
-  imports: [],
+  imports: [TPipe],
   templateUrl: 'hero.html',
   styleUrl: 'hero.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { ContentService } from '../../data/content.service';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { RevealDirective } from '../../shared/directives/reveal.directive';
 import { SeoService } from '../../core/seo.service';
 import { IconExternal } from '../../shared/icons/feather-icons';
@@ -10,7 +11,7 @@ import { IconGitHub } from '../../shared/icons/feather-icons';
  */
 @Component({
   selector: 'app-archive',
-  imports: [RevealDirective, IconExternal, IconGitHub],
+  imports: [RevealDirective, IconExternal, IconGitHub, TPipe],
   templateUrl: 'archive.html',
   styleUrl: 'archive.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

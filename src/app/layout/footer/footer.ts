@@ -9,6 +9,8 @@ import {
 import { isPlatformBrowser } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
 import { config } from '../../config';
+import { I18nService } from '../../core/i18n.service';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { IconFork, IconStar } from '../../shared/icons/feather-icons';
 
 interface GitHubRepoInfo {
@@ -23,7 +25,7 @@ interface GitHubRepoInfo {
  */
 @Component({
   selector: 'app-footer',
-  imports: [IconStar, IconFork],
+  imports: [IconStar, IconFork, TPipe],
   templateUrl: 'footer.html',
   styleUrl: 'footer.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -31,6 +33,8 @@ interface GitHubRepoInfo {
 export class Footer {
   private readonly http = inject(HttpClient);
   private readonly platformId = inject(PLATFORM_ID);
+
+  readonly i18n = inject(I18nService);
 
   readonly socials = config.socialMedia;
   readonly repoUrl = config.urls.githubRepo(config.githubRepo.owner, config.githubRepo.repo);

@@ -8,6 +8,7 @@ import {
   output,
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { IconLoader } from '../../shared/icons/icon-loader';
 
 /**
@@ -18,7 +19,7 @@ import { IconLoader } from '../../shared/icons/icon-loader';
  */
 @Component({
   selector: 'app-loader',
-  imports: [IconLoader],
+  imports: [IconLoader, TPipe],
   templateUrl: 'loader.html',
   styleUrl: 'loader.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

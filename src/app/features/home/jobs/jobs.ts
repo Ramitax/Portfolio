@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, ElementRef, computed, inject, signal, viewChildren } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
+import { TPipe } from '../../../shared/pipes/t.pipe';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 
 /**
@@ -10,7 +11,7 @@ import { RevealDirective } from '../../../shared/directives/reveal.directive';
  */
 @Component({
   selector: 'app-jobs',
-  imports: [RevealDirective],
+  imports: [RevealDirective, TPipe],
   templateUrl: 'jobs.html',
   styleUrl: 'jobs.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

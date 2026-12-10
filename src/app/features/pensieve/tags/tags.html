@@ -1,10 +1,10 @@
 <main class="container">
       <span class="breadcrumb">
         <span class="arrow">&larr;</span>
-        <a [routerLink]="routes.pensieve">All memories</a>
+        <a [routerLink]="routes.pensieve">{{ 'pensieve.allMemories' | t }}</a>
       </span>
 
-      <h1>Tags</h1>
+      <h1>{{ 'pensieve.tagsHeading' | t }}</h1>
       <ul class="fancy-list">
         @for (tag of tags(); track tag.slug) {
           <li>

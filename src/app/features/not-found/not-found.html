@@ -1,8 +1,8 @@
 <main class="container fill-height">
       <div class="fadeup" [class.mounted]="mounted()">
-        <h1 class="title">404</h1>
-        <p class="subtitle">Page Not Found</p>
-        <a class="home-button" routerLink="/">Go Home</a>
+        <h1 class="title">{{ 'notFound.code' | t }}</h1>
+        <p class="subtitle">{{ 'notFound.heading' | t }}</p>
+        <a class="home-button" routerLink="/">{{ 'notFound.goHome' | t }}</a>
       </div>
     </main>
   

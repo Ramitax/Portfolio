@@ -1,37 +1,36 @@
 <div [appClickOutside]="menuOpen()" (clickOutside)="close()">
-      <button
-        #button
-        class="hamburger"
-        [class.open]="menuOpen()"
-        (click)="toggle()"
-        aria-label="Menu"
-        [attr.aria-expanded]="menuOpen()">
-        <div class="ham-box">
-          <div class="ham-box-inner"></div>
-        </div>
-      </button>
-
-      <aside
-        #sidebar
-        class="sidebar"
-        [class.open]="menuOpen()"
-        [attr.aria-hidden]="!menuOpen()"
-        [attr.tabindex]="menuOpen() ? 1 : -1">
-        <nav #nav aria-label="Mobile">
-          <ol>
-            @for (link of navLinks; track link.url; let i = $index) {
-              <li>
-                <a
-                  [routerLink]="link.url.substring(0, link.url.indexOf('#'))"
-                  [fragment]="link.url.split('#')[1]"
-                  (click)="close()">
-                  {{ link.label }}
-                </a>
-              </li>
-            }
-          </ol>
-          <a [href]="routes.resume" class="resume-link" (click)="close()">Resume</a>
-        </nav>
-      </aside>
+  <button
+    #button
+    class="hamburger"
+    [class.open]="menuOpen()"
+    (click)="toggle()"
+    [attr.aria-label]="'nav.menu' | t"
+    [attr.aria-expanded]="menuOpen()">
+    <div class="ham-box">
+      <div class="ham-box-inner"></div>
     </div>
-  
+  </button>
+
+  <aside
+    #sidebar
+    class="sidebar"
+    [class.open]="menuOpen()"
+    [attr.aria-hidden]="!menuOpen()"
+    [attr.tabindex]="menuOpen() ? 1 : -1">
+    <nav #nav aria-label="Mobile">
+      <ol>
+        @for (link of navLinks; track link.url; let i = $index) {
+          <li>
+            <a
+              [routerLink]="link.url.substring(0, link.url.indexOf('#'))"
+              [fragment]="link.url.split('#')[1]"
+              (click)="close()">
+              {{ link.key | t }}
+            </a>
+          </li>
+        }
+      </ol>
+      <a [href]="routes.resume" class="resume-link" (click)="close()">{{ 'nav.resume' | t }}</a>
+    </nav>
+  </aside>
+</div>

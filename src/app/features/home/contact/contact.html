@@ -1,13 +1,9 @@
 <section id="contact" appReveal>
-      <h2 class="numbered-heading overline">What's Next?</h2>
+  <h2 class="numbered-heading overline">{{ 'contact.overline' | t }}</h2>
 
-      <h2 class="title">Get In Touch</h2>
+  <h2 class="title">{{ 'contact.heading' | t }}</h2>
 
-      <p>
-        Although I'm not currently looking for any new opportunities, my inbox is always open.
-        Whether you have a question or just want to say hi, I'll try my best to get back to you!
-      </p>
+  <p>{{ 'contact.body' | t }}</p>
 
-      <a class="email-link" [href]="'mailto:' + email">Say Hello</a>
-    </section>
-  
+  <a class="email-link" [href]="'mailto:' + email">{{ 'contact.cta' | t }}</a>
+</section>

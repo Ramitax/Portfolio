@@ -1,12 +1,12 @@
 <section id="projects">
-      <h2 class="numbered-heading" appReveal>Some Things I've Built</h2>
+      <h2 class="numbered-heading" appReveal>{{ 'featured.heading' | t }}</h2>
 
       <ul class="grid">
         @for (project of featured(); track project.title; let i = $index) {
           <li class="project" appReveal [appReveal]="{ delay: i * 100 }">
             <div class="project-content">
               <div>
-                <p class="project-overline">Featured Project</p>
+                <p class="project-overline">{{ 'featured.overline' | t }}</p>
                 <h3 class="project-title">
                   <a [href]="project.external || project.github">{{ project.title }}</a>
                 </h3>
@@ -20,15 +20,15 @@
                 }
                 <div class="project-links">
                   @if (project.cta) {
-                    <a [href]="project.cta" aria-label="Course Link" class="cta">Learn More</a>
+                    <a [href]="project.cta" [attr.aria-label]="'featured.courseLink' | t" class="cta">{{ 'featured.learnMore' | t }}</a>
                   }
                   @if (project.github) {
-                    <a [href]="project.github" aria-label="GitHub Link">
+                    <a [href]="project.github" [attr.aria-label]="'featured.githubLink' | t">
                       <svg app-icon-github aria-hidden="true"></svg>
                     </a>
                   }
                   @if (project.external && !project.cta) {
-                    <a [href]="project.external" aria-label="External Link" class="external">
+                    <a [href]="project.external" [attr.aria-label]="'featured.externalLink' | t" class="external">
                       <svg app-icon-external aria-hidden="true"></svg>
                     </a>
                   }

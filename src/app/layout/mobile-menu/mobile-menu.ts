@@ -11,6 +11,8 @@ import {
   viewChild,
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
+import { I18nService } from '../../core/i18n.service';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { Router, RouterLink, NavigationEnd } from '@angular/router';
 import { filter } from 'rxjs';
 import { config } from '../../config';
@@ -23,12 +25,13 @@ import { ClickOutsideDirective } from '../../shared/directives/click-outside.dir
  */
 @Component({
   selector: 'app-mobile-menu',
-  imports: [RouterLink, ClickOutsideDirective],
+  imports: [RouterLink, ClickOutsideDirective, TPipe],
   templateUrl: 'mobile-menu.html',
   styleUrl: 'mobile-menu.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class MobileMenu {
+  readonly i18n = inject(I18nService);
   readonly routes = config.routes;
   private readonly router = inject(Router);
   private readonly destroyRef = inject(DestroyRef);

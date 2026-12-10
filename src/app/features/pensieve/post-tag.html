@@ -2,7 +2,7 @@
       <article class="post-container">
         <span class="breadcrumb">
           <span class="arrow">&larr;</span>
-          <a [routerLink]="routes.pensieve">All memories</a>
+          <a [routerLink]="routes.pensieve">{{ 'pensieve.allMemories' | t }}</a>
         </span>
 
         <header class="post-header">
@@ -27,7 +27,7 @@
 
         <h1 class="tag-heading">
           <span>#{{ tag.name }}</span>
-          <span class="all-tags"><a [routerLink]="routes.pensieveTags">View all tags</a></span>
+          <span class="all-tags"><a [routerLink]="routes.pensieveTags">{{ 'pensieve.viewAllTags' | t }}</a></span>
         </h1>
 
         <ul class="fancy-list">

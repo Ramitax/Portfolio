@@ -1,43 +1,36 @@
 <section id="about" appReveal>
-      <h2 class="numbered-heading">About Me</h2>
+  <h2 class="numbered-heading">{{ 'about.heading' | t }}</h2>
 
-      <div class="inner">
-        <div class="text">
-          <div>
-            <p>
-              Hello! My name is Brittany and I enjoy creating things that live on the internet. My
-              interest in web development started back in 2012 when I decided to try editing custom
-              Tumblr themes — turns out hacking together a custom reblog button taught me a lot about
-              HTML &amp; CSS!
-            </p>
-            <p>
-              Fast-forward to today, and I've had the privilege of working at
-              <a [href]="urls.mullenlowe">an advertising agency</a>,
-              <a [href]="urls.starry">a start-up</a>,
-              <a [href]="urls.apple">a huge corporation</a>, and
-              <a [href]="urls.scout">a student-led design studio</a>. My main
-              focus these days is building accessible, inclusive products and digital experiences at
-              <a [href]="urls.upstatement">Upstatement</a> for a variety of clients.
-            </p>
-            <p>
-              I also recently <a [href]="urls.course">launched a course</a>
-              that covers everything you need to build a web app with the Spotify API using Node &amp; React.
-            </p>
-            <p>Here are a few technologies I've been working with recently:</p>
-          </div>
-
-          <ul class="skills-list">
-            @for (skill of skills; track skill) {
-              <li>{{ skill }}</li>
-            }
-          </ul>
-        </div>
-
-        <div class="pic">
-          <div class="wrapper">
-            <a href="#" class="img" tabindex="-1" aria-hidden="true"></a>
-          </div>
-        </div>
+  <div class="inner">
+    <div class="text">
+      <div>
+        <p>{{ 'about.p1' | t }}</p>
+        <p>
+          {{ 'about.p2a' | t }}
+          <a [href]="urls.mullenlowe">{{ 'about.p2b' | t }}</a>,
+          <a [href]="urls.starry">{{ 'about.p2c' | t }}</a>,
+          <a [href]="urls.apple">{{ 'about.p2d' | t }}</a>, and
+          <a [href]="urls.scout">{{ 'about.p2e' | t }}</a>. {{ 'about.p2f' | t }}
+          <a [href]="urls.upstatement">Upstatement</a> {{ 'about.p2g' | t }}
+        </p>
+        <p>
+          {{ 'about.p3a' | t }} <a [href]="urls.course">{{ 'about.p3b' | t }}</a>
+          {{ 'about.p3c' | t }}
+        </p>
+        <p>{{ 'about.p4' | t }}</p>
       </div>
-    </section>
-  
+
+      <ul class="skills-list">
+        @for (skill of skills; track skill) {
+          <li>{{ skill }}</li>
+        }
+      </ul>
+    </div>
+
+    <div class="pic">
+      <div class="wrapper">
+        <a href="#" class="img" tabindex="-1" [attr.aria-label]="'about.headshotAlt' | t"></a>
+      </div>
+    </div>
+  </div>
+</section>

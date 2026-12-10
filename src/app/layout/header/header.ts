@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { RouterLink } from '@angular/router';
 import { config } from '../../config';
 import { ScrollDirectionService } from '../../core/scroll-direction.service';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { IconHex } from '../../shared/icons/icon-hex';
 import { IconLogo } from '../../shared/icons/icon-logo';
 import { MobileMenu } from '../mobile-menu/mobile-menu';
@@ -12,7 +13,7 @@ import { MobileMenu } from '../mobile-menu/mobile-menu';
  */
 @Component({
   selector: 'app-header',
-  imports: [RouterLink, IconHex, IconLogo, MobileMenu],
+  imports: [RouterLink, IconHex, IconLogo, MobileMenu, TPipe],
   templateUrl: 'header.html',
   styleUrl: 'header.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -21,6 +22,7 @@ export class Header {
   readonly routes = config.routes;
   private readonly scroll = inject(ScrollDirectionService);
 
+  /** navLinks carry i18n keys instead of fixed labels. */
   readonly navLinks = config.navLinks;
     readonly isHome = true; // loader gate exists only on home, as in the original
 

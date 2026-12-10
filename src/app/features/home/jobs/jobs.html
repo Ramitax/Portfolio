@@ -1,8 +1,8 @@
 <section id="jobs" appReveal>
-      <h2 class="numbered-heading">Where I've Worked</h2>
+      <h2 class="numbered-heading">{{ 'jobs.heading' | t }}</h2>
 
       <div class="inner">
-        <div class="tab-list" role="tablist" aria-label="Job tabs" (keydown)="onKeyDown($event)" tabindex="-1">
+        <div class="tab-list" role="tablist" [attr.aria-label]="'jobs.tablistLabel' | t" (keydown)="onKeyDown($event)" tabindex="-1">
           @for (job of jobs(); track job.company; let i = $index) {
             <button
               #tab
@@ -34,7 +34,7 @@
               <h3>
                 <span>{{ job.title }}</span>
                 <span class="company">
-                  &nbsp;@&nbsp;
+                  &nbsp;{{ 'jobs.at' | t }}&nbsp;
                   <a [href]="job.url" class="inline-link">{{ job.company }}</a>
                 </span>
               </h3>

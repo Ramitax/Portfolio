@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { ContentService } from '../../../data/content.service';
+import { TPipe } from '../../../shared/pipes/t.pipe';
 import { RevealDirective } from '../../../shared/directives/reveal.directive';
 import { IconExternal } from '../../../shared/icons/feather-icons';
 import { IconGitHub } from '../../../shared/icons/feather-icons';
@@ -10,7 +11,7 @@ import { IconGitHub } from '../../../shared/icons/feather-icons';
  */
 @Component({
   selector: 'app-featured',
-  imports: [RevealDirective, IconGitHub, IconExternal],
+  imports: [RevealDirective, IconGitHub, IconExternal, TPipe],
   templateUrl: 'featured.html',
   styleUrl: 'featured.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

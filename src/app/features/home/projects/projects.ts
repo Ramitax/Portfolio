@@ -6,6 +6,7 @@ import { IconExternal } from '../../../shared/icons/feather-icons';
 import { IconFolder } from '../../../shared/icons/feather-icons';
 import { IconGitHub } from '../../../shared/icons/feather-icons';
 import { config } from '../../../config';
+import { TPipe } from '../../../shared/pipes/t.pipe';
 
 const GRID_LIMIT = 6;
 
@@ -15,7 +16,7 @@ const GRID_LIMIT = 6;
  */
 @Component({
   selector: 'app-projects',
-  imports: [RouterLink, RevealDirective, IconFolder, IconGitHub, IconExternal],
+  imports: [RouterLink, RevealDirective, IconFolder, IconGitHub, IconExternal, TPipe],
   templateUrl: 'projects.html',
   styleUrl: 'projects.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

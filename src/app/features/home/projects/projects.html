@@ -1,7 +1,7 @@
 <section id="work" class="projects">
-      <h2 class="projects-heading" appReveal>Other Noteworthy Projects</h2>
+      <h2 class="projects-heading" appReveal>{{ 'projects.heading' | t }}</h2>
 
-      <a class="archive-link" [routerLink]="routes.archive" appReveal>view the archive</a>
+      <a class="archive-link" [routerLink]="routes.archive" appReveal>{{ 'projects.viewArchive' | t }}</a>
 
       <ul class="projects-grid">
         @for (project of projectsToShow(); track project.title; let i = $index) {
@@ -14,12 +14,12 @@
                   </div>
                   <div class="project-links">
                     @if (project.github) {
-                      <a [href]="project.github" aria-label="GitHub Link" target="_blank" rel="noreferrer">
+                      <a [href]="project.github" [attr.aria-label]="'projects.githubLink' | t" target="_blank" rel="noreferrer">
                         <svg app-icon-github aria-hidden="true"></svg>
                       </a>
                     }
                     @if (project.external) {
-                      <a [href]="project.external" aria-label="External Link" class="external" target="_blank" rel="noreferrer">
+                      <a [href]="project.external" [attr.aria-label]="'projects.externalLink' | t" class="external" target="_blank" rel="noreferrer">
                         <svg app-icon-external aria-hidden="true"></svg>
                       </a>
                     }
@@ -45,7 +45,7 @@
       </ul>
 
       <button class="more-button" (click)="toggleShowMore()">
-        Show {{ showMore() ? 'Less' : 'More' }}
+        {{ showMore() ? ('projects.showLess' | t) : ('projects.showMore' | t) }}
       </button>
     </section>
   

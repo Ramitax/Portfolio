@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
+import { TPipe } from '../../shared/pipes/t.pipe';
 import { RouterLink } from '@angular/router';
 import { ContentService } from '../../data/content.service';
 import { SeoService } from '../../core/seo.service';
@@ -9,7 +10,7 @@ import { config } from '../../config';
  */
 @Component({
   selector: 'app-pensieve',
-  imports: [RouterLink],
+  imports: [RouterLink, TPipe],
   templateUrl: 'pensieve.html',
   styleUrl: 'pensieve.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
