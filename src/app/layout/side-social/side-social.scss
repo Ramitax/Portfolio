@@ -34,12 +34,13 @@
       }
 
       li {
+        padding-bottom: 20px;
         &:last-of-type {
-          margin-bottom: 20px;
+          margin-bottom: 10px;
         }
 
         a {
-          padding: 10px;
+          padding: 20px;
 
           &:hover,
           &:focus {
