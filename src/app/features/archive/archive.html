@@ -1,0 +1,46 @@
+<header appReveal>
+      <h1 class="big-heading">Archive</h1>
+      <p class="subtitle">A big list of things I've worked on</p>
+    </header>
+
+    <div class="table-container" appReveal [appReveal]="{ delay: 200, viewFactor: 0 }">
+      <table>
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Title</th>
+            <th class="hide-on-mobile">Made at</th>
+            <th class="hide-on-mobile">Built with</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (project of projects(); track project.title; let i = $index) {
+            <tr appReveal [appReveal]="{ delay: i * 10 }">
+              <td class="overline year">{{ yearOf(project.date) }}</td>
+              <td class="title">{{ project.title }}</td>
+              <td class="company hide-on-mobile">
+                @if (project.company) { <span>{{ project.company }}</span> } @else { <span>—</span> }
+              </td>
+              <td class="tech hide-on-mobile">
+                @for (item of project.tech; track item; let j = $index) {
+                  <span>{{ item }}</span>
+                  @if (j !== project.tech.length - 1) { <span class="separator">&middot;</span> }
+                }
+              </td>
+              <td class="links">
+                <div>
+                  @if (project.external) {
+                    <a [href]="project.external" aria-label="External Link"><svg app-icon-external aria-hidden="true"></svg></a>
+                  }
+                  @if (project.github) {
+                    <a [href]="project.github" aria-label="GitHub Link"><svg app-icon-github aria-hidden="true"></svg></a>
+                  }
+                </div>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  

@@ -19,45 +19,8 @@ import { IconLoader } from '../../shared/icons/icon-loader';
 @Component({
   selector: 'app-loader',
   imports: [IconLoader],
-  template: `
-    <div class="loader mounted">
-      <div class="logo-wrapper mounted">
-        <svg app-icon-loader id="logo" aria-hidden="true"></svg>
-      </div>
-    </div>
-  `,
-  styles: `
-    @use 'styles/mixins' as *;
-
-    .loader {
-      @include flex-center;
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      background-color: var(--dark-navy);
-      z-index: 99;
-
-      .logo-wrapper {
-        width: max-content;
-        max-width: 100px;
-        transition: var(--transition);
-        opacity: 1;
-
-        svg {
-          display: block;
-          width: 100%;
-          height: 100%;
-          margin: 0 auto;
-          fill: none;
-          user-select: none;
-          #B {
-            opacity: 0;
-          }
-        }
-      }
-    }
-  `,
+  templateUrl: 'loader.html',
+  styleUrl: 'loader.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Loader {

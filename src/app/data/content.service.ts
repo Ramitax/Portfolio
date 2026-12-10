@@ -1,6 +1,11 @@
 import { Injectable } from '@angular/core';
 import contentJson from './content.json';
-import type { ContentData, FeaturedProject, Job, Post, Project, Tag } from './content.types';
+import type { ContentData } from '../types/content-data';
+import type { FeaturedProject } from '../types/featured-project';
+import type { Job } from '../types/job';
+import type { Post } from '../types/post';
+import type { Project } from '../types/project';
+import type { Tag } from '../types/tag';
 
 /**
  * Central access to build-time generated content (content.json).

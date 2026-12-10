@@ -13,14 +13,7 @@ import { Projects } from './projects/projects';
 @Component({
   selector: 'app-home',
   imports: [Hero, About, Jobs, Featured, Projects, Contact],
-  template: `
-    <app-hero />
-    <app-about />
-    <app-jobs />
-    <app-featured />
-    <app-projects />
-    <app-contact />
-  `,
+  templateUrl: 'home.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Home {}

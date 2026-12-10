@@ -1,0 +1,51 @@
+@if (post(); as post) {
+      <article class="post-container">
+        <span class="breadcrumb">
+          <span class="arrow">&larr;</span>
+          <a [routerLink]="routes.pensieve">All memories</a>
+        </span>
+
+        <header class="post-header">
+          <h1 class="medium-heading">{{ post.title }}</h1>
+          <p class="subtitle">
+            <time>{{ formatDate(post.date) }}</time>
+            <span>&nbsp;&mdash;&nbsp;</span>
+            @for (tag of post.tags; track tag; let i = $index) {
+              <a [routerLink]="['/pensieve/tags', tagSlugFor(tag)]" class="tag" [class.mr]="i < post.tags.length - 1">#{{ tag }}</a>
+            }
+          </p>
+        </header>
+
+        <div class="post-content" [innerHTML]="post.html"></div>
+      </article>
+    } @else if (tag(); as tag) {
+      <main class="tag-container">
+        <span class="breadcrumb">
+          <span class="arrow">&larr;</span>
+          <a [routerLink]="routes.pensieve">All memories</a>
+        </span>
+
+        <h1 class="tag-heading">
+          <span>#{{ tag.name }}</span>
+          <span class="all-tags"><a [routerLink]="routes.pensieveTags">View all tags</a></span>
+        </h1>
+
+        <ul class="fancy-list">
+          @for (p of tagPosts(); track p.slug) {
+            <li>
+              <h2><a [routerLink]="p.slug">{{ p.title }}</a></h2>
+              <p class="subtitle">
+                <time>{{ formatDate(p.date) }}</time>
+                <span>&nbsp;&mdash;&nbsp;</span>
+                @for (t of p.tags; track t) {
+                  <a [routerLink]="['/pensieve/tags', tagSlugFor(t)]" class="tag">#{{ t }}</a>
+                }
+              </p>
+            </li>
+          }
+        </ul>
+      </main>
+    } @else {
+      <main class="fill-height"></main>
+    }
+  

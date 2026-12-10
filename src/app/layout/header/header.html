@@ -1,0 +1,35 @@
+<header class="header" [class.scrolled-up]="showCompact()" [class.scrolled-down]="hidden()">
+      <nav class="nav" aria-label="Primary">
+        <div class="logo" [class.mounted]="mounted()">
+          <a routerLink="/" fragment="" aria-label="home" class="fade">
+            <div class="hex-container">
+              <svg app-icon-hex aria-hidden="true"></svg>
+            </div>
+            <div class="logo-container">
+              <svg app-icon-logo aria-hidden="true"></svg>
+            </div>
+          </a>
+        </div>
+
+        <div class="links">
+          <ol>
+            @for (link of navLinks; track link.url; let i = $index) {
+              <li
+                class="fadedown"
+                [class.mounted]="mounted()"
+                [style.--delay]="(isHome ? i * 100 : 0) + 'ms'">
+                <a [routerLink]="link.url.substring(0, link.url.indexOf('#'))" [fragment]="link.url.split('#')[1]">
+                  {{ link.label }}
+                </a>
+              </li>
+            }
+          </ol>
+          <div class="fadedown" [class.mounted]="mounted()" [style.--delay]="(isHome ? navLinks.length * 100 : 0) + 'ms'">
+            <a class="resume-button" [href]="routes.resume" target="_blank" rel="noopener noreferrer">Resume</a>
+          </div>
+        </div>
+
+        <app-mobile-menu [class.fade]="true" [class.mounted]="mounted()" />
+      </nav>
+    </header>
+  

@@ -1,0 +1,61 @@
+<section id="projects">
+      <h2 class="numbered-heading" appReveal>Some Things I've Built</h2>
+
+      <ul class="grid">
+        @for (project of featured(); track project.title; let i = $index) {
+          <li class="project" appReveal [appReveal]="{ delay: i * 100 }">
+            <div class="project-content">
+              <div>
+                <p class="project-overline">Featured Project</p>
+                <h3 class="project-title">
+                  <a [href]="project.external || project.github">{{ project.title }}</a>
+                </h3>
+                <div class="project-description" [innerHTML]="project.html"></div>
+                @if (project.tech.length) {
+                  <ul class="project-tech-list">
+                    @for (tech of project.tech; track tech) {
+                      <li>{{ tech }}</li>
+                    }
+                  </ul>
+                }
+                <div class="project-links">
+                  @if (project.cta) {
+                    <a [href]="project.cta" aria-label="Course Link" class="cta">Learn More</a>
+                  }
+                  @if (project.github) {
+                    <a [href]="project.github" aria-label="GitHub Link">
+                      <svg app-icon-github aria-hidden="true"></svg>
+                    </a>
+                  }
+                  @if (project.external && !project.cta) {
+                    <a [href]="project.external" aria-label="External Link" class="external">
+                      <svg app-icon-external aria-hidden="true"></svg>
+                    </a>
+                  }
+                </div>
+              </div>
+            </div>
+
+            <div class="project-image">
+              <a [href]="project.external || project.github || '#'">
+                <picture>
+                  @if (project.cover) {
+                    <source [srcset]="optimizedSrcset(project.cover)" type="image/webp" />
+                    <source [srcset]="optimizedSrcset(project.cover, 'avif')" type="image/avif" />
+                  }
+                  <img
+                    class="img"
+                    [src]="project.cover"
+                    [alt]="project.title"
+                    width="700"
+                    height="438"
+                    loading="lazy"
+                  />
+                </picture>
+              </a>
+            </div>
+          </li>
+        }
+      </ul>
+    </section>
+  

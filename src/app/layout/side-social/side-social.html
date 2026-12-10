@@ -1,0 +1,19 @@
+<div class="side" [class.mounted]="mounted()">
+      <ul class="fade">
+        @for (social of socials; track social.url) {
+          <li>
+            <a [href]="social.url" [attr.aria-label]="social.name" target="_blank" rel="noreferrer">
+              @switch (social.name) {
+                @case ('GitHub') { <svg app-icon-github aria-hidden="true"></svg> }
+                @case ('Instagram') { <svg app-icon-instagram aria-hidden="true"></svg> }
+                @case ('Twitter') { <svg app-icon-twitter aria-hidden="true"></svg> }
+                @case ('Linkedin') { <svg app-icon-linkedin aria-hidden="true"></svg> }
+                @case ('Codepen') { <svg app-icon-codepen aria-hidden="true"></svg> }
+                @default { <svg app-icon-github aria-hidden="true"></svg> }
+              }
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
+  

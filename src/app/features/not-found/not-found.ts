@@ -7,41 +7,8 @@ import { RouterLink } from '@angular/router';
 @Component({
   selector: 'app-not-found',
   imports: [RouterLink],
-  template: `
-    <main class="container fill-height">
-      <div class="fadeup" [class.mounted]="mounted()">
-        <h1 class="title">404</h1>
-        <p class="subtitle">Page Not Found</p>
-        <a class="home-button" routerLink="/">Go Home</a>
-      </div>
-    </main>
-  `,
-  styles: `
-    @use 'styles/mixins' as *;
-
-    .container {
-      text-align: center;
-    }
-
-    .title {
-      color: var(--green);
-      font-family: var(--font-mono);
-      font-size: clamp(var(--fz-sm), 5vw, var(--fz-lg));
-      font-weight: 400;
-      margin-bottom: 20px;
-    }
-
-    .subtitle {
-      font-size: clamp(40px, 8vw, 80px);
-      color: var(--lightest-slate);
-      font-weight: 600;
-      margin: 0 0 40px;
-    }
-
-    .home-button {
-      @include big-button;
-    }
-  `,
+  templateUrl: 'not-found.html',
+  styleUrl: 'not-found.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NotFound {

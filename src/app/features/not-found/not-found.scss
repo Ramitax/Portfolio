@@ -1,0 +1,25 @@
+@use 'styles/mixins' as *;
+
+    .container {
+      text-align: center;
+    }
+
+    .title {
+      color: var(--green);
+      font-family: var(--font-mono);
+      font-size: clamp(var(--fz-sm), 5vw, var(--fz-lg));
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: clamp(40px, 8vw, 80px);
+      color: var(--lightest-slate);
+      font-weight: 600;
+      margin: 0 0 40px;
+    }
+
+    .home-button {
+      @include big-button;
+    }
+  

@@ -25,25 +25,8 @@ import { ReducedMotionService } from './core/reduced-motion.service';
 @Component({
   selector: 'app-root',
   imports: [RouterOutlet, Header, Footer, SideSocial, SideEmail, Loader],
-  template: `
-    @if (showLoader()) {
-      <app-loader (finishLoading)="onFinishLoading()" />
-    }
-    <a class="skip-to-content" href="#content">Skip to content</a>
-    <app-header />
-    <app-side-social />
-    <app-side-email />
-    <main id="content" [class.content-hidden]="showLoader()">
-      <router-outlet />
-    </main>
-    <app-footer />
-  `,
-  styles: `
-    // keep the page behind the loader unscrollable/invisible until revealed
-    main.content-hidden {
-      visibility: hidden;
-    }
-  `,
+  templateUrl: 'app.html',
+  styleUrl: 'app.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class App implements OnDestroy {

@@ -1,0 +1,40 @@
+<main class="container">
+      <header>
+        <h1 class="big-heading">Pensieve</h1>
+        <p class="subtitle">
+          <a [href]="urls.pensieveOrigin">a collection of memories</a>
+        </p>
+      </header>
+
+      <ul class="grid">
+        @for (post of posts(); track post.slug) {
+          <li class="post">
+            <div class="post__inner">
+              <header>
+                <div class="post__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="bookmark">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                </div>
+                <h5 class="post__title">
+                  <a [routerLink]="post.slug">{{ post.title }}</a>
+                </h5>
+                <p class="post__desc">{{ post.description }}</p>
+              </header>
+
+              <footer>
+                <span class="post__date">{{ formatDate(post.date) }}</span>
+                <ul class="post__tags">
+                  @for (tag of post.tags; track tag) {
+                    <li>
+                      <a [routerLink]="['/pensieve/tags', tagSlug(tag)]" class="inline-link">#{{ tag }}</a>
+                    </li>
+                  }
+                </ul>
+              </footer>
+            </div>
+          </li>
+        }
+      </ul>
+    </main>
+  

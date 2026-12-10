@@ -1,0 +1,51 @@
+<section id="work" class="projects">
+      <h2 class="projects-heading" appReveal>Other Noteworthy Projects</h2>
+
+      <a class="archive-link" [routerLink]="routes.archive" appReveal>view the archive</a>
+
+      <ul class="projects-grid">
+        @for (project of projectsToShow(); track project.title; let i = $index) {
+          <li class="project fadeup" [class.mounted]="mounted()" [style.--delay]="staggerDelay(i)">
+            <div class="project-inner">
+              <header>
+                <div class="project-top">
+                  <div class="folder">
+                    <svg app-icon-folder aria-hidden="true"></svg>
+                  </div>
+                  <div class="project-links">
+                    @if (project.github) {
+                      <a [href]="project.github" aria-label="GitHub Link" target="_blank" rel="noreferrer">
+                        <svg app-icon-github aria-hidden="true"></svg>
+                      </a>
+                    }
+                    @if (project.external) {
+                      <a [href]="project.external" aria-label="External Link" class="external" target="_blank" rel="noreferrer">
+                        <svg app-icon-external aria-hidden="true"></svg>
+                      </a>
+                    }
+                  </div>
+                </div>
+                <h3 class="project-title">
+                  <a [href]="project.external || project.github || '#'">{{ project.title }}</a>
+                </h3>
+                <div class="project-description" [innerHTML]="project.html"></div>
+              </header>
+              <footer>
+                @if (project.tech.length) {
+                  <ul class="project-tech-list">
+                    @for (tech of project.tech; track tech) {
+                      <li>{{ tech }}</li>
+                    }
+                  </ul>
+                }
+              </footer>
+            </div>
+          </li>
+        }
+      </ul>
+
+      <button class="more-button" (click)="toggleShowMore()">
+        Show {{ showMore() ? 'Less' : 'More' }}
+      </button>
+    </section>
+  
