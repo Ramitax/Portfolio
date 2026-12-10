@@ -40,6 +40,13 @@ export class RevealDirective implements OnDestroy {
     node.style.transform = `translateY(${distance}px)`;
     node.style.transition = `opacity ${duration}ms var(--easing) ${delay}ms, transform ${duration}ms var(--easing) ${delay}ms`;
 
+    // A section taller than the viewport can never reach the configured
+    // visible fraction (e.g. landscape phones), so it would stay hidden.
+    // In that case reveal as soon as any part enters the viewport.
+    const viewFactor = cfg.viewFactor ?? 0.25;
+    const tallerThanViewport = node.getBoundingClientRect().height > window.innerHeight * (1 / viewFactor) * 0.9;
+    const threshold = tallerThanViewport ? 0 : viewFactor;
+
     this.observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -50,7 +57,7 @@ export class RevealDirective implements OnDestroy {
           }
         }
       },
-      { threshold: cfg.viewFactor ?? 0.25 },
+      { threshold },
     );
     this.observer.observe(node);
   }
