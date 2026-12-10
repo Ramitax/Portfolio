@@ -31,6 +31,12 @@
         padding-left: 50px;
         margin-left: -50px;
         margin-bottom: 30px;
+
+        // touch scroll with no visible scrollbar (as on iOS by default)
+        scrollbar-width: none;
+        &::-webkit-scrollbar {
+          display: none;
+        }
       }
 
       @media (max-width: 480px) {

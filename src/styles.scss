@@ -84,6 +84,8 @@ body {
   font-family: var(--font-sans);
   font-size: var(--fz-xl);
   line-height: 1.3;
+  width: 100%;
+  overflow-x: hidden;
 
   @media (max-width: 480px) {
     font-size: var(--fz-lg);
@@ -219,6 +221,12 @@ main {
     font-size: clamp(16px, 3vw, 20px);
   }
 
+  // Narrow screens: let long headings wrap instead of overflowing
+  // (longer strings in some locales, e.g. Spanish).
+  @media (max-width: 480px) {
+    white-space: normal;
+  }
+
   &::after {
     content: '';
     display: block;
@@ -229,13 +237,12 @@ main {
     margin-left: 20px;
     background-color: var(--dark-slate);
 
-    @media (max-width: 1080px) {
-      width: 100px;
-    }
+    // shrink with the container instead of overflowing on narrow screens
+    min-width: 0;
+    flex: 1;
 
     @media (max-width: 480px) {
-      width: 0;
-      margin: 0;
+      display: none;
     }
   }
 }
