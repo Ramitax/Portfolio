@@ -1,12 +1,19 @@
 @if (showLoader()) {
-      <app-loader (finishLoading)="onFinishLoading()" />
-    }
-    <a class="skip-to-content" href="#content">Skip to content</a>
-    <app-header />
-    <app-side-social />
-    <app-side-email />
-    <main id="content" [class.content-hidden]="showLoader()">
-      <router-outlet />
-    </main>
+  <app-loader (finishLoading)="onFinishLoading()" />
+}
+<a class="skip-to-content" href="#content">Skip to content</a>
+<app-header />
+<app-side-social />
+<app-side-email />
+<main
+  id="content"
+  [class.fill-height]="isHomeRoute()"
+  [class.content-hidden]="showLoader()">
+  <router-outlet />
+  @if (isHomeRoute()) {
     <app-footer />
-  
+  }
+</main>
+@if (!isHomeRoute()) {
+  <app-footer />
+}

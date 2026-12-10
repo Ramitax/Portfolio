@@ -10,7 +10,7 @@ import {
 } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
-import { filter, take } from 'rxjs';
+import { filter } from 'rxjs';
 import { Footer } from './layout/footer/footer';
 import { Loader } from './layout/loader/loader';
 import { SideEmail } from './layout/side-email/side-email';
@@ -38,6 +38,9 @@ export class App implements OnDestroy {
   /** Loader only on first visit to home, skipped under reduced motion. */
   readonly showLoader = signal(false);
 
+  /** Home fills the viewport and owns the footer (original .fillHeight). */
+  readonly isHomeRoute = signal(true);
+
   private hashToFocus: string | null = null;
   private readonly scrollListener = (): void => {
     this.hashToFocus = null;
@@ -57,12 +60,12 @@ export class App implements OnDestroy {
       window.addEventListener('touchmove', this.scrollListener, { passive: true });
     });
 
-    this.router.events
-      .pipe(
-        filter((e) => e instanceof NavigationEnd),
-        take(1),
-      )
-      .subscribe(() => this.onFinishLoading());
+    this.router.events.pipe(filter((e) => e instanceof NavigationEnd)).subscribe((e) => {
+      const nav = e as NavigationEnd;
+      const url = nav.url.split('#')[0];
+      this.isHomeRoute.set(url === '/' || url === '');
+      this.onFinishLoading();
+    });
   }
 
   onFinishLoading(): void {
