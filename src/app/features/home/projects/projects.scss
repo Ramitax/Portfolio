@@ -16,7 +16,6 @@
       @include inline-link;
       font-family: var(--font-mono);
       font-size: var(--fz-sm);
-      margin-top: -10px;
 
       &::after {
         bottom: 0.1em;
@@ -27,6 +26,7 @@
       @include reset-list;
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 15px;
       margin: 50px 0 0;
 
       @media (max-width: 1080px) {
@@ -93,6 +93,13 @@
           height: 40px;
           color: var(--green);
         }
+      }
+
+      .project-links {
+        display: flex;
+        align-items: center;
+        margin-right: -10px;
+        color: var(--light-slate);
       }
 
       .project-title {

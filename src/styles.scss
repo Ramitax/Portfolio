@@ -303,11 +303,21 @@ main {
 }
 
 // ---------- Links ----------
-// Base: links inherit color and get green on hover (as in the original).
+// Base: links inherit color and get green on hover (nav, rails, cards).
 a {
   color: inherit;
   text-decoration: none;
   text-decoration-skip-ink: auto;
+
+  &:hover,
+  &:focus {
+    color: var(--green);
+  }
+}
+
+// Links inside running prose are always green (as in the original About).
+p a {
+  color: var(--green);
 
   &:hover,
   &:focus {

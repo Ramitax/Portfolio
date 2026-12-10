@@ -11,7 +11,8 @@
     }
 
     .overline {
-      display: block;
+      display: flex;
+      justify-content: center;
       margin-bottom: 20px;
       color: var(--green);
       font-family: var(--font-mono);

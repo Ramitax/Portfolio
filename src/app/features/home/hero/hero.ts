@@ -15,7 +15,7 @@ import { TPipe } from '../../../shared/pipes/t.pipe';
 })
 export class Hero {
   readonly urls = config.urls;
-  readonly name = config.siteTitle.split(' ')[0];
+  readonly name = config.siteTitle;
   readonly items = [1, 2, 3, 4, 5].map((index) => ({ index }));
   readonly mounted = signal(false);
 
