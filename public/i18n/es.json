@@ -87,6 +87,14 @@
     "credit": "Diseñado y construido por Brittany Chiang",
     "language": "Idioma"
   },
+  "theme": {
+    "label": "Tema de color",
+    "light": "Cambiar a modo claro",
+    "dark": "Cambiar a modo oscuro"
+  },
+  "lang": {
+    "label": "Idioma"
+  },
   "loader": {
     "logoAlt": "Logo de carga"
   }

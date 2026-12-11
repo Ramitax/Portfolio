@@ -62,33 +62,3 @@
         }
       }
     }
-  
-
-.lang-switcher {
-  margin-top: 15px;
-  display: flex;
-  justify-content: center;
-  gap: 6px;
-}
-
-.lang-button {
-  background: transparent;
-  border: 1px solid transparent;
-  border-radius: var(--border-radius);
-  color: var(--slate);
-  font-family: var(--font-mono);
-  font-size: var(--fz-xxs);
-  padding: 4px 8px;
-  cursor: pointer;
-  transition: var(--transition);
-
-  &:hover {
-    color: var(--green);
-  }
-
-  &.active {
-    color: var(--green);
-    border-color: var(--green-tint);
-    background-color: var(--green-tint);
-  }
-}

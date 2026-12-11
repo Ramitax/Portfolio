@@ -33,17 +33,5 @@
         </div>
       }
     </a>
-
-    <div class="lang-switcher" role="group" [attr.aria-label]="'footer.language' | t">
-      @for (lang of i18n.available; track lang) {
-        <button
-          type="button"
-          class="lang-button"
-          [class.active]="i18n.language() === lang"
-          (click)="i18n.setLanguage(lang)">
-          {{ lang.toUpperCase() }}
-        </button>
-      }
-    </div>
   </div>
 </footer>

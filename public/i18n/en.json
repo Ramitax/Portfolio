@@ -87,6 +87,14 @@
     "credit": "Designed & Built by Brittany Chiang",
     "language": "Language"
   },
+  "theme": {
+    "label": "Color theme",
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "lang": {
+    "label": "Language"
+  },
   "loader": {
     "logoAlt": "Loader logo"
   }

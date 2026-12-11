@@ -17,6 +17,7 @@
   --green-tint: rgba(100, 255, 218, 0.1);
   --pink: #f57dff;
   --blue: #57cbff;
+  --nav-bg: rgba(10, 25, 47, 0.85);
 
   // Fonts
   --font-sans: 'Inter', -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -49,4 +50,23 @@
   --ham-y: 2px;
   --ham-rotate: 45deg;
   --ham-rotate-neg: -135deg;
+}
+
+/* Light theme — only colors are overridden (fonts, layout and motion are shared). */
+html[data-theme='light'] {
+  --dark-navy: #e8edf6;
+  --navy: #f7f9fc;
+  --light-navy: #ffffff;
+  --lightest-navy: #d7dfee;
+  --navy-shadow: rgba(10, 25, 47, 0.12);
+  --dark-slate: #7c8aa8;
+  --slate: #46536e;
+  --light-slate: #3a4664;
+  --lightest-slate: #0a192f;
+  --white: #0a192f;
+  --green: #0b7a63;
+  --green-tint: rgba(11, 122, 99, 0.1);
+  --pink: #b32ec4;
+  --blue: #0b6fa4;
+  --nav-bg: rgba(247, 249, 252, 0.85);
 }

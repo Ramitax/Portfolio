@@ -1,10 +1,13 @@
 import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { config } from '../../config';
+import { I18nService } from '../../core/i18n.service';
 import { ScrollDirectionService } from '../../core/scroll-direction.service';
+import { ThemeService } from '../../core/theme.service';
 import { TPipe } from '../../shared/pipes/t.pipe';
 import { IconHex } from '../../shared/icons/icon-hex';
 import { IconLogo } from '../../shared/icons/icon-logo';
+import { IconMoon, IconSun } from '../../shared/icons/feather-icons';
 import { MobileMenu } from '../mobile-menu/mobile-menu';
 
 /**
@@ -13,13 +16,15 @@ import { MobileMenu } from '../mobile-menu/mobile-menu';
  */
 @Component({
   selector: 'app-header',
-  imports: [RouterLink, IconHex, IconLogo, MobileMenu, TPipe],
+  imports: [RouterLink, IconHex, IconLogo, IconSun, IconMoon, MobileMenu, TPipe],
   templateUrl: 'header.html',
   styleUrl: 'header.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class Header {
   readonly routes = config.routes;
+  readonly theme = inject(ThemeService);
+  readonly i18n = inject(I18nService);
   private readonly scroll = inject(ScrollDirectionService);
 
   /** navLinks carry i18n keys instead of fixed labels. */

@@ -1,14 +1,51 @@
 <header class="header" [class.scrolled-up]="showCompact()" [class.scrolled-down]="hidden()">
   <nav class="nav" aria-label="Primary">
-    <div class="logo" [class.mounted]="mounted()">
-      <a routerLink="/" fragment="" [attr.aria-label]="'nav.home' | t" class="fade">
-        <div class="hex-container">
-          <svg app-icon-hex aria-hidden="true"></svg>
+    <div class="nav-left">
+      <div class="logo" [class.mounted]="mounted()">
+        <a routerLink="/" fragment="" [attr.aria-label]="'nav.home' | t" class="fade">
+          <div class="hex-container">
+            <svg app-icon-hex aria-hidden="true"></svg>
+          </div>
+          <div class="logo-container">
+            <svg app-icon-logo aria-hidden="true"></svg>
+          </div>
+        </a>
+      </div>
+
+      <div class="controls">
+        <div class="seg" role="group" [attr.aria-label]="'theme.label' | t">
+          <button
+            type="button"
+            class="seg-btn"
+            [class.active]="theme.theme() === 'light'"
+            (click)="theme.setTheme('light')"
+            [attr.aria-label]="'theme.light' | t"
+            [attr.aria-pressed]="theme.theme() === 'light'">
+            <svg app-icon-sun aria-hidden="true"></svg>
+          </button>
+          <button
+            type="button"
+            class="seg-btn"
+            [class.active]="theme.theme() === 'dark'"
+            (click)="theme.setTheme('dark')"
+            [attr.aria-label]="'theme.dark' | t"
+            [attr.aria-pressed]="theme.theme() === 'dark'">
+            <svg app-icon-moon aria-hidden="true"></svg>
+          </button>
         </div>
-        <div class="logo-container">
-          <svg app-icon-logo aria-hidden="true"></svg>
+        <div class="seg" role="group" [attr.aria-label]="'lang.label' | t">
+          @for (lang of i18n.available; track lang) {
+            <button
+              type="button"
+              class="seg-btn lang-btn"
+              [class.active]="i18n.language() === lang"
+              (click)="i18n.setLanguage(lang)"
+              [attr.aria-pressed]="i18n.language() === lang">
+              {{ lang.toUpperCase() }}
+            </button>
+          }
         </div>
-      </a>
+      </div>
     </div>
 
     <div class="links">
